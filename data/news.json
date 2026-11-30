@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "Which of these names are not a character of JoJo's Bizarre Adventure?",
+      "question": "In what dialogue did Socrates defend himself to the court of Athens? ",
       "options": [
-        "Risotto Nero",
-        "JoJo Kikasu",
-        "Jean-Pierre Polnareff",
-        "George Joestar"
+        "The Euthyphro",
+        "The Apology",
+        "The Laws",
+        "The Republic"
       ],
-      "answer": "JoJo Kikasu",
-      "category": "Entertainment: Japanese Anime & Manga",
-      "explanation": "Correct answer: JoJo Kikasu"
+      "answer": "The Apology",
+      "category": "History",
+      "explanation": "Correct answer: The Apology"
     },
     {
-      "question": "In \"The Legend of Zelda: Ocarina of Time,\" what is the maximum amount of rupees that Link can carry?",
+      "question": "How many Millibars (mbar) to 1 Inch of Mercury (inHg)",
       "options": [
-        "500",
-        "999",
-        "5000",
-        "1000"
+        "33.9",
+        "30.0",
+        "27.4",
+        "10.6"
       ],
-      "answer": "500",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: 500"
+      "answer": "33.9",
+      "category": "Science: Mathematics",
+      "explanation": "Correct answer: 33.9"
     },
     {
-      "question": "In the Doctor Who universe, how many times can a time lord normally regenerate?",
+      "question": "Where is the fast food chain \"Panda Express\" headquartered?",
       "options": [
-        "13",
-        "11",
-        "12",
-        "15"
+        "Rosemead, California",
+        "San Diego, California",
+        "Fresno, California",
+        "Sacramento, California"
       ],
-      "answer": "12",
-      "category": "Entertainment: Television",
-      "explanation": "Correct answer: 12"
+      "answer": "Rosemead, California",
+      "category": "Geography",
+      "explanation": "Correct answer: Rosemead, California"
     },
     {
-      "question": "Which of the following is not a faction in Tom Clancy's The Division?",
+      "question": "In web design, what does CSS stand for?",
       "options": [
-        "Cleaners",
-        "Last Man Batallion",
-        "CDC",
-        "Rikers"
+        "Counter Strike: Source",
+        "Cascading Style Sheet",
+        "Corrective Style Sheet",
+        "Computer Style Sheet"
       ],
-      "answer": "CDC",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: CDC"
+      "answer": "Cascading Style Sheet",
+      "category": "Science: Computers",
+      "explanation": "Correct answer: Cascading Style Sheet"
     },
     {
-      "question": "Who was the first official world chess champion?",
+      "question": "To which language family does Kazakh belong?",
       "options": [
-        "Emanuel Lasker",
-        "Bobby Fischer",
-        "Wilhelm Steinitz",
-        "José Raúl Capablanca"
+        "Mongolic",
+        "Uralic",
+        "Turkic",
+        "Indo-European"
       ],
-      "answer": "Wilhelm Steinitz",
-      "category": "Entertainment: Board Games",
-      "explanation": "Correct answer: Wilhelm Steinitz"
+      "answer": "Turkic",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: Turkic"
     }
   ],
-  "quiz_updated_at": "2026-11-29T05:20:43.066540+00:00",
+  "quiz_updated_at": "2026-11-30T05:28:52.929060+00:00",
   "debrief": "",
   "concept": {
     "title": "",
