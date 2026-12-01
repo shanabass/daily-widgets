@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "In what dialogue did Socrates defend himself to the court of Athens? ",
+      "question": "In Splatoon 2's Hero Mode, which agent does the player take the role of?",
       "options": [
-        "The Euthyphro",
-        "The Apology",
-        "The Laws",
-        "The Republic"
+        "Agent 4",
+        "Agent 1",
+        "Agent 2",
+        "Agent 3"
       ],
-      "answer": "The Apology",
-      "category": "History",
-      "explanation": "Correct answer: The Apology"
+      "answer": "Agent 4",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Agent 4"
     },
     {
-      "question": "How many Millibars (mbar) to 1 Inch of Mercury (inHg)",
+      "question": "In Finding Nemo, what was the name of Nemo's mom?",
       "options": [
-        "33.9",
-        "30.0",
-        "27.4",
-        "10.6"
+        "Sandy",
+        "Pearl",
+        "Shelly",
+        "Coral"
       ],
-      "answer": "33.9",
-      "category": "Science: Mathematics",
-      "explanation": "Correct answer: 33.9"
+      "answer": "Coral",
+      "category": "Entertainment: Film",
+      "explanation": "Correct answer: Coral"
     },
     {
-      "question": "Where is the fast food chain \"Panda Express\" headquartered?",
+      "question": "Which UK country features a dragon on their flag?",
       "options": [
-        "Rosemead, California",
-        "San Diego, California",
-        "Fresno, California",
-        "Sacramento, California"
+        "England",
+        "Wales",
+        "North Ireland",
+        "Scotland"
       ],
-      "answer": "Rosemead, California",
+      "answer": "Wales",
       "category": "Geography",
-      "explanation": "Correct answer: Rosemead, California"
+      "explanation": "Correct answer: Wales"
     },
     {
-      "question": "In web design, what does CSS stand for?",
+      "question": "Who was the guitarist in the band \"The Doors\"?",
       "options": [
-        "Counter Strike: Source",
-        "Cascading Style Sheet",
-        "Corrective Style Sheet",
-        "Computer Style Sheet"
+        "Eric Clapton",
+        "John Densmore",
+        "Jimi Hendrix",
+        "Robby Krieger"
       ],
-      "answer": "Cascading Style Sheet",
-      "category": "Science: Computers",
-      "explanation": "Correct answer: Cascading Style Sheet"
+      "answer": "Robby Krieger",
+      "category": "Entertainment: Music",
+      "explanation": "Correct answer: Robby Krieger"
     },
     {
-      "question": "To which language family does Kazakh belong?",
+      "question": "America's Strategic Defense System during the Cold War was nicknamed after this famous movie.",
       "options": [
-        "Mongolic",
-        "Uralic",
-        "Turkic",
-        "Indo-European"
+        "Star Wars",
+        "Alien",
+        "Blade Runner",
+        "Jaws"
       ],
-      "answer": "Turkic",
-      "category": "General Knowledge",
-      "explanation": "Correct answer: Turkic"
+      "answer": "Star Wars",
+      "category": "History",
+      "explanation": "Correct answer: Star Wars"
     }
   ],
-  "quiz_updated_at": "2026-11-30T05:28:52.929060+00:00",
+  "quiz_updated_at": "2026-12-01T06:35:11.590765+00:00",
   "debrief": "",
   "concept": {
     "title": "",
