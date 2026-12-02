@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "In Splatoon 2's Hero Mode, which agent does the player take the role of?",
+      "question": "Which company developed the video game \"Borderlands\"?",
       "options": [
-        "Agent 4",
-        "Agent 1",
-        "Agent 2",
-        "Agent 3"
+        "2K Games",
+        "Activision",
+        "Rockstar Games",
+        "Gearbox Software"
       ],
-      "answer": "Agent 4",
+      "answer": "Gearbox Software",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Agent 4"
+      "explanation": "Correct answer: Gearbox Software"
     },
     {
-      "question": "In Finding Nemo, what was the name of Nemo's mom?",
+      "question": "In ancient Greece, if your job were a \"hippeus\" which of these would you own?",
       "options": [
-        "Sandy",
-        "Pearl",
-        "Shelly",
-        "Coral"
+        "Boat",
+        "Weave",
+        "Horse",
+        "Guitar"
       ],
-      "answer": "Coral",
-      "category": "Entertainment: Film",
-      "explanation": "Correct answer: Coral"
+      "answer": "Horse",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: Horse"
     },
     {
-      "question": "Which UK country features a dragon on their flag?",
+      "question": "Which rock band released the album \"The Bends\" in March 1995?",
       "options": [
-        "England",
-        "Wales",
-        "North Ireland",
-        "Scotland"
+        "Nirvana",
+        "Coldplay",
+        "U2",
+        "Radiohead"
       ],
-      "answer": "Wales",
-      "category": "Geography",
-      "explanation": "Correct answer: Wales"
-    },
-    {
-      "question": "Who was the guitarist in the band \"The Doors\"?",
-      "options": [
-        "Eric Clapton",
-        "John Densmore",
-        "Jimi Hendrix",
-        "Robby Krieger"
-      ],
-      "answer": "Robby Krieger",
+      "answer": "Radiohead",
       "category": "Entertainment: Music",
-      "explanation": "Correct answer: Robby Krieger"
+      "explanation": "Correct answer: Radiohead"
     },
     {
-      "question": "America's Strategic Defense System during the Cold War was nicknamed after this famous movie.",
+      "question": "How many times do you fight the Imprisoned in The Legend of Zelda: Skyward Sword?",
       "options": [
-        "Star Wars",
-        "Alien",
-        "Blade Runner",
-        "Jaws"
+        "4",
+        "3",
+        "5",
+        "2"
       ],
-      "answer": "Star Wars",
-      "category": "History",
-      "explanation": "Correct answer: Star Wars"
+      "answer": "3",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: 3"
+    },
+    {
+      "question": "Which of the following is the term for \"surgical complications resulting from surgical sponges left inside the patient's body?",
+      "options": [
+        "Gossypiboma",
+        "Jentacular",
+        "Meupareunia",
+        "Gongoozler"
+      ],
+      "answer": "Gossypiboma",
+      "category": "Science & Nature",
+      "explanation": "Correct answer: Gossypiboma"
     }
   ],
-  "quiz_updated_at": "2026-12-01T06:35:11.590765+00:00",
+  "quiz_updated_at": "2026-12-02T06:19:49.850007+00:00",
   "debrief": "",
   "concept": {
     "title": "",
