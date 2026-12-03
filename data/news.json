@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "Which company developed the video game \"Borderlands\"?",
+      "question": "What was the transfer of disease, crops, and people across the Atlantic shortly after the discovery of the Americas called?",
       "options": [
-        "2K Games",
-        "Activision",
-        "Rockstar Games",
-        "Gearbox Software"
+        "Triangle Trade",
+        "The Columbian Exchange",
+        "Transatlantic Slave Trade",
+        "The Silk Road"
       ],
-      "answer": "Gearbox Software",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Gearbox Software"
+      "answer": "The Columbian Exchange",
+      "category": "History",
+      "explanation": "Correct answer: The Columbian Exchange"
     },
     {
-      "question": "In ancient Greece, if your job were a \"hippeus\" which of these would you own?",
+      "question": "When was the first episode of Soul Eater released?",
       "options": [
-        "Boat",
-        "Weave",
-        "Horse",
-        "Guitar"
+        "2008",
+        "2011",
+        "2003",
+        "2005"
       ],
-      "answer": "Horse",
-      "category": "General Knowledge",
-      "explanation": "Correct answer: Horse"
+      "answer": "2008",
+      "category": "Entertainment: Japanese Anime & Manga",
+      "explanation": "Correct answer: 2008"
     },
     {
-      "question": "Which rock band released the album \"The Bends\" in March 1995?",
+      "question": "How many games in the Crash Bandicoot series were released on the original Playstation?",
       "options": [
-        "Nirvana",
-        "Coldplay",
-        "U2",
-        "Radiohead"
-      ],
-      "answer": "Radiohead",
-      "category": "Entertainment: Music",
-      "explanation": "Correct answer: Radiohead"
-    },
-    {
-      "question": "How many times do you fight the Imprisoned in The Legend of Zelda: Skyward Sword?",
-      "options": [
-        "4",
-        "3",
         "5",
-        "2"
+        "3",
+        "6",
+        "4"
       ],
-      "answer": "3",
+      "answer": "5",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: 3"
+      "explanation": "Correct answer: 5"
     },
     {
-      "question": "Which of the following is the term for \"surgical complications resulting from surgical sponges left inside the patient's body?",
+      "question": "In Diablo lore, this lesser evil spawned from one of the seven heads of Tathamet, and was known as the Maiden of Anguish.",
       "options": [
-        "Gossypiboma",
-        "Jentacular",
-        "Meupareunia",
-        "Gongoozler"
+        "Malthael",
+        "Valla",
+        "Andariel",
+        "Kashya"
       ],
-      "answer": "Gossypiboma",
-      "category": "Science & Nature",
-      "explanation": "Correct answer: Gossypiboma"
+      "answer": "Andariel",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Andariel"
+    },
+    {
+      "question": "Which of these is not a song on the album Graduation by Kanye West?",
+      "options": [
+        "The Glory",
+        "Big Brother",
+        "I Wonder",
+        "Waves"
+      ],
+      "answer": "Waves",
+      "category": "Entertainment: Music",
+      "explanation": "Correct answer: Waves"
     }
   ],
-  "quiz_updated_at": "2026-12-02T06:19:49.850007+00:00",
+  "quiz_updated_at": "2026-12-03T06:37:42.543205+00:00",
   "debrief": "",
   "concept": {
     "title": "",
