@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "What was the transfer of disease, crops, and people across the Atlantic shortly after the discovery of the Americas called?",
+      "question": "Who is attributed credit for recording the epic poem The Odyssey?",
       "options": [
-        "Triangle Trade",
-        "The Columbian Exchange",
-        "Transatlantic Slave Trade",
-        "The Silk Road"
+        "Socrates",
+        "Homer",
+        "Aristotle",
+        "Odysseus"
       ],
-      "answer": "The Columbian Exchange",
+      "answer": "Homer",
       "category": "History",
-      "explanation": "Correct answer: The Columbian Exchange"
+      "explanation": "Correct answer: Homer"
     },
     {
-      "question": "When was the first episode of Soul Eater released?",
+      "question": "Which of these is the name of the largest city in the US state Tennessee?",
       "options": [
-        "2008",
-        "2011",
-        "2003",
-        "2005"
+        "Alexandria",
+        "Thebes",
+        "Luxor",
+        "Memphis"
       ],
-      "answer": "2008",
-      "category": "Entertainment: Japanese Anime & Manga",
-      "explanation": "Correct answer: 2008"
+      "answer": "Memphis",
+      "category": "Geography",
+      "explanation": "Correct answer: Memphis"
     },
     {
-      "question": "How many games in the Crash Bandicoot series were released on the original Playstation?",
+      "question": "Which of these colours is NOT featured in the logo for Google?",
       "options": [
-        "5",
-        "3",
-        "6",
-        "4"
+        "Pink",
+        "Green",
+        "Blue",
+        "Yellow"
       ],
-      "answer": "5",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: 5"
+      "answer": "Pink",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: Pink"
     },
     {
-      "question": "In Diablo lore, this lesser evil spawned from one of the seven heads of Tathamet, and was known as the Maiden of Anguish.",
+      "question": "What is a fundamental element of the Gothic style of architecture?",
       "options": [
-        "Malthael",
-        "Valla",
-        "Andariel",
-        "Kashya"
+        "pointed arch",
+        "façades surmounted by a pediment ",
+        "internal frescoes",
+        "coffered ceilings"
       ],
-      "answer": "Andariel",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Andariel"
+      "answer": "pointed arch",
+      "category": "Art",
+      "explanation": "Correct answer: pointed arch"
     },
     {
-      "question": "Which of these is not a song on the album Graduation by Kanye West?",
+      "question": "Which slogan did the fast food company, McDonald's, use before their \"I'm Lovin' It\" slogan?",
       "options": [
-        "The Glory",
-        "Big Brother",
-        "I Wonder",
-        "Waves"
+        "Why Pay More!?",
+        "Have It Your Way",
+        "We Love to See You Smile",
+        "Making People Happy Through Food"
       ],
-      "answer": "Waves",
-      "category": "Entertainment: Music",
-      "explanation": "Correct answer: Waves"
+      "answer": "We Love to See You Smile",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: We Love to See You Smile"
     }
   ],
-  "quiz_updated_at": "2026-12-03T06:37:42.543205+00:00",
+  "quiz_updated_at": "2026-12-04T05:27:35.784625+00:00",
   "debrief": "",
   "concept": {
     "title": "",
