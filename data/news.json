@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "Who is attributed credit for recording the epic poem The Odyssey?",
+      "question": "The words \"bungalow\" and \"shampoo\" originate from the languages of which country?",
       "options": [
-        "Socrates",
-        "Homer",
-        "Aristotle",
-        "Odysseus"
+        "Ethiopia",
+        "India",
+        "Papua New Guinea",
+        "China"
       ],
-      "answer": "Homer",
-      "category": "History",
-      "explanation": "Correct answer: Homer"
+      "answer": "India",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: India"
     },
     {
-      "question": "Which of these is the name of the largest city in the US state Tennessee?",
+      "question": "What is the largest rapid transit system in the world by number of stations, with 472 stations in operation?",
       "options": [
-        "Alexandria",
-        "Thebes",
-        "Luxor",
-        "Memphis"
+        "Shanghai Metro",
+        "London Underground",
+        "New York City Subway",
+        "Berlin U-Bahn"
       ],
-      "answer": "Memphis",
+      "answer": "New York City Subway",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: New York City Subway"
+    },
+    {
+      "question": "What is the standard SI unit for time?",
+      "options": [
+        "Day",
+        "Hour",
+        "Minute",
+        "Second"
+      ],
+      "answer": "Second",
+      "category": "Science & Nature",
+      "explanation": "Correct answer: Second"
+    },
+    {
+      "question": "The historical city Timbuktu is located in which West African country?",
+      "options": [
+        "Mali",
+        "Niger",
+        "Senegal",
+        "Burkina Faso"
+      ],
+      "answer": "Mali",
       "category": "Geography",
-      "explanation": "Correct answer: Memphis"
+      "explanation": "Correct answer: Mali"
     },
     {
-      "question": "Which of these colours is NOT featured in the logo for Google?",
+      "question": "In the PAYDAY series, who betrayed the PAYDAY gang that got Hoxton arrested?",
       "options": [
-        "Pink",
-        "Green",
-        "Blue",
-        "Yellow"
+        "The Elephant",
+        "Vlad",
+        "The Dentist",
+        "Hector"
       ],
-      "answer": "Pink",
-      "category": "General Knowledge",
-      "explanation": "Correct answer: Pink"
-    },
-    {
-      "question": "What is a fundamental element of the Gothic style of architecture?",
-      "options": [
-        "pointed arch",
-        "façades surmounted by a pediment ",
-        "internal frescoes",
-        "coffered ceilings"
-      ],
-      "answer": "pointed arch",
-      "category": "Art",
-      "explanation": "Correct answer: pointed arch"
-    },
-    {
-      "question": "Which slogan did the fast food company, McDonald's, use before their \"I'm Lovin' It\" slogan?",
-      "options": [
-        "Why Pay More!?",
-        "Have It Your Way",
-        "We Love to See You Smile",
-        "Making People Happy Through Food"
-      ],
-      "answer": "We Love to See You Smile",
-      "category": "General Knowledge",
-      "explanation": "Correct answer: We Love to See You Smile"
+      "answer": "Hector",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Hector"
     }
   ],
-  "quiz_updated_at": "2026-12-04T05:27:35.784625+00:00",
+  "quiz_updated_at": "2026-12-05T05:17:34.848142+00:00",
   "debrief": "",
   "concept": {
     "title": "",
