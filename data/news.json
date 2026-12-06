@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "The words \"bungalow\" and \"shampoo\" originate from the languages of which country?",
+      "question": "Mark Wahlberg played the titular character of which 2008 video-game adaptation?",
       "options": [
-        "Ethiopia",
-        "India",
-        "Papua New Guinea",
-        "China"
+        "Hitman",
+        "God Of War",
+        "Max Payne",
+        "Alan Wake"
       ],
-      "answer": "India",
-      "category": "General Knowledge",
-      "explanation": "Correct answer: India"
+      "answer": "Max Payne",
+      "category": "Entertainment: Film",
+      "explanation": "Correct answer: Max Payne"
     },
     {
-      "question": "What is the largest rapid transit system in the world by number of stations, with 472 stations in operation?",
+      "question": "Which of these paintings did Johannes Vermeer not paint?",
       "options": [
-        "Shanghai Metro",
-        "London Underground",
-        "New York City Subway",
-        "Berlin U-Bahn"
+        "Bacchus",
+        "The Lacemaker",
+        "The Milkmaid",
+        "Girl with a Pearl Earring"
       ],
-      "answer": "New York City Subway",
-      "category": "General Knowledge",
-      "explanation": "Correct answer: New York City Subway"
+      "answer": "Bacchus",
+      "category": "Art",
+      "explanation": "Correct answer: Bacchus"
     },
     {
-      "question": "What is the standard SI unit for time?",
+      "question": "Approximately how many Apple I personal computers were created?",
       "options": [
-        "Day",
-        "Hour",
-        "Minute",
-        "Second"
+        "200",
+        "500",
+        "1000",
+        "100"
       ],
-      "answer": "Second",
-      "category": "Science & Nature",
-      "explanation": "Correct answer: Second"
+      "answer": "200",
+      "category": "Science: Computers",
+      "explanation": "Correct answer: 200"
     },
     {
-      "question": "The historical city Timbuktu is located in which West African country?",
+      "question": "What Touhou Project character's first ever appearance was as a midboss in the eighth game, Imperishable Night?",
       "options": [
-        "Mali",
-        "Niger",
-        "Senegal",
-        "Burkina Faso"
+        "Kaguya Houraisan",
+        "Rumia",
+        "Mystia Lorelei",
+        "Tewi Inaba"
       ],
-      "answer": "Mali",
-      "category": "Geography",
-      "explanation": "Correct answer: Mali"
-    },
-    {
-      "question": "In the PAYDAY series, who betrayed the PAYDAY gang that got Hoxton arrested?",
-      "options": [
-        "The Elephant",
-        "Vlad",
-        "The Dentist",
-        "Hector"
-      ],
-      "answer": "Hector",
+      "answer": "Tewi Inaba",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Hector"
+      "explanation": "Correct answer: Tewi Inaba"
+    },
+    {
+      "question": "In what year did the anime adaptation of \"March Comes In Like A Lion\" air?",
+      "options": [
+        "2016",
+        "2017",
+        "2018",
+        "2015"
+      ],
+      "answer": "2016",
+      "category": "Entertainment: Cartoon & Animations",
+      "explanation": "Correct answer: 2016"
     }
   ],
-  "quiz_updated_at": "2026-12-05T05:17:34.848142+00:00",
+  "quiz_updated_at": "2026-12-06T05:19:37.143491+00:00",
   "debrief": "",
   "concept": {
     "title": "",
