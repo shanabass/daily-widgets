@@ -1,112 +1,112 @@
 {
   "title": "The Morning Brief",
   "status": "rss_ready",
-  "updated_at": "2026-12-04T05:17:43.221726+00:00",
+  "updated_at": "2026-12-07T05:23:05.801195+00:00",
   "headlines": [
     {
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T05:10:30+00:00",
-      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices."
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T04:25:00+00:00",
+      "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day."
     },
     {
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T04:38:48+00:00",
-      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death."
-    },
-    {
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T04:33:50+00:00",
-      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
-    },
-    {
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T04:22:31+00:00",
-      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro."
-    },
-    {
-      "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T03:39:36+00:00",
-      "summary": "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer."
-    },
-    {
-      "title": "Edmundo Gonzalez Urrutia, ex-candidat de l'opposition au Venezuela, est de retour d'exil",
+      "title": "La Malaisie démarre une nouvelle vague de renvoi de migrants vers la Birmanie",
       "source": "France 24",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
-      "published_at": "2026-12-04T03:24:36+00:00",
-      "summary": "Après plus de deux ans d'exil en Espagne, Edmundo Gonzalez Urrutia, ancien candidat à la présidentielle au Venezuela, est arrivé à Caracas jeudi soir, accueilli par la cheffe de l'opposition María Corina Machado."
+      "url": "https://www.france24.com/fr/asie-pacifique/20261207-la-malaisie-d%C3%A9marre-une-nouvelle-vague-de-renvoi-de-migrants-vers-la-birmanie",
+      "published_at": "2026-12-07T02:23:32+00:00",
+      "summary": "Quelque 1 450 migrants birmans en Malaisie doivent être renvoyés lundi par bateau dans leur pays. Le gouvernement malaisien prévoit de renvoyer plus de 6 800 migrants en décembre au total. Alors que les ONG s'inquiètent, la Malaisie assure qu'aucun réfugié ni demandeur d'asile ne figure parmi les expulsés."
     },
     {
-      "title": "Number of billionaires hits record high, banking giant says",
+      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T01:51:56+00:00",
-      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T01:35:32+00:00",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
     },
     {
-      "title": "Scandale bancaire au Paraguay : une deuxième phase de restitution de fonds commence",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T01:32:32+00:00",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+    },
+    {
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T00:45:21+00:00",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
+    },
+    {
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T00:28:13+00:00",
+      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
+    },
+    {
+      "title": "En Chypre du Nord, l'opposition pro-réunification arrive en tête des législatives",
       "source": "France 24",
-      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261204-paraguay-ueno-scandale-bancaire-deuxieme-phase-restitution-fonds",
-      "published_at": "2026-12-04T01:43:12+00:00",
-      "summary": "Jusqu'à 40 000 dollars supplémentaires vont être versés aux épargnants lésés par l'effondrement de la banque Ueno au Paraguay, dans le cadre d'une deuxième phase de restitution de fonds qui démarre vendredi. Cette crise avait conduit à la destitution et l'inculpation du chef de l'État Santiago Peña, accusé d'avoir favorisé l'entité financière."
+      "url": "https://www.france24.com/fr/europe/20261207-en-chypre-du-nord-l-opposition-pro-r%C3%A9unification-arrive-en-t%C3%AAte-des-l%C3%A9gislatives",
+      "published_at": "2026-12-07T00:27:31+00:00",
+      "summary": "Le Parti républicain turc, de centre gauche et favorable à la réunification de l'île, est arrivé en tête, dimanche, des législatives de la République turque de Chypre du Nord. La dynamique se renforce pour raviver les pourparlers sur la question chypriote."
     },
     {
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T01:41:18+00:00",
-      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
-    },
-    {
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T00:19:25+00:00",
-      "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles."
-    },
-    {
-      "title": "Why people see totally different social media comments",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T00:14:54+00:00",
-      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?"
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T00:05:38+00:00",
+      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict."
     },
     {
-      "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T00:09:49+00:00",
-      "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong."
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T00:05:33+00:00",
+      "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
     },
     {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03T23:02:31+00:00",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+      "title": "Présidentielle 2027 : \"La dynamique autour de Lisnard va rapidement toucher son plafond de verre\"",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-pr%C3%A9sidentielle-2027-la-dynamique-autour-de-lisnard-va-rapidement-toucher-son-plafond-de-verre",
+      "published_at": "2026-12-06T23:21:00+00:00",
+      "summary": "Au menu de Présidentielle 2027 : David Lisnard poursuit sa progression dans les sondages, Raphaël Glucksmann en meeting à Paris et le gouvernement Lecornu qui joue sa survie cette semaine sur le budget"
     },
     {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03T22:51:27+00:00",
-      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+      "title": "BrixHub : trois mises en examen dans l'enquête sur le moteur de recherche de données piratées",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
+      "published_at": "2026-12-06T23:00:31+00:00",
+      "summary": "Le parquet de Paris a annoncé dimanche la mise en examen, fin novembre, de trois jeunes hommes, dont un placé en détention provisoire, dans l'enquête sur BrixHub, un moteur de recherche donnant accès à près de 10 milliards de données personnelles issues de fuites."
     },
     {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03T22:21:29+00:00",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
+      "title": "Des attaques dans le centre du Nigeria font au moins 80 morts",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/afrique/20261206-afrique-nigeria-attaques-centre-moins-80-morts",
+      "published_at": "2026-12-06T22:42:42+00:00",
+      "summary": "Des attaques survenues jeudi et vendredi dans l'État de Plateau, dans le centre du Nigeria, ont fait au moins 80 morts, selon un bilan officiel qui pourrait s'aggraver. L'insécurité est un enjeu majeur des élections du 16 janvier, alors que le pays et confronté à des attaques jihadistes et à des raids de bandes armées."
+    },
+    {
+      "title": "Afrique : comment réinventer l’enseignement de l’histoire africaine ?",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-afrique-comment-r%C3%A9inventer-l-enseignement-de-l-histoire-africaine",
+      "published_at": "2026-12-06T22:14:13+00:00",
+      "summary": "Quelle histoire enseigne-t-on aujourd’hui aux jeunes Africains ? Plus de soixante ans après le lancement de l’Histoire générale de l’Afrique, l’UNESCO poursuit son travail de transmission avec de nouveaux outils pédagogiques, dont une frise chronologique retraçant l’histoire du continent en 170 dates, des premiers hominidés à nos jours. Comment dép"
+    },
+    {
+      "title": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris",
+      "published_at": "2026-12-06T21:37:51+00:00",
+      "summary": "\"La République c'est nous\" : Raphaël Glucksmann a lancé dimanche à Paris sa campagne présidentielle lors de son premier grand meeting. Le candidat y a défendu sa vision de la présidence – \"ni Dieu, ni César, ni tribun\" – pour convaincre les électeurs de refuser un \"second tour suicidaire\" entre RN et LFI. Retrouvez son discours en intégralité."
+    },
+    {
+      "title": "Nitzan Horowitz : \"Gadi Eisenkot a fait le nécessaire, c'est un moment historique pour Israël\"",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261206-nitzan-horowitz-gadi-eisenkot-a-fait-le-n%C3%A9cessaire-c-est-un-moment-historique-pour-isra%C3%ABl",
+      "published_at": "2026-12-06T20:35:18+00:00",
+      "summary": "Edition spéciale consacrée à l'annonce par Gadi Eisenkot de la formation d'un gouvernement \"d'urgence\" minoritaire en Israël, en remplacement du gouvernement sortant dirigé par Benyamin Netanyahou. Avec l'invité d'Au Cœur de l'info, le journaliste et ancien ministre israélien de la Santé Nitzan Horowitz, nos correspondants Stéphane Amar à Jerusalem"
     }
   ],
   "quiz": [
