@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "Mark Wahlberg played the titular character of which 2008 video-game adaptation?",
+      "question": "Who painted \"American Gothic\"?",
       "options": [
-        "Hitman",
-        "God Of War",
-        "Max Payne",
-        "Alan Wake"
+        "Anita Malfatti",
+        "Marc Chagall",
+        "Pablo Picasso",
+        "Grant Wood"
       ],
-      "answer": "Max Payne",
-      "category": "Entertainment: Film",
-      "explanation": "Correct answer: Max Payne"
-    },
-    {
-      "question": "Which of these paintings did Johannes Vermeer not paint?",
-      "options": [
-        "Bacchus",
-        "The Lacemaker",
-        "The Milkmaid",
-        "Girl with a Pearl Earring"
-      ],
-      "answer": "Bacchus",
+      "answer": "Grant Wood",
       "category": "Art",
-      "explanation": "Correct answer: Bacchus"
+      "explanation": "Correct answer: Grant Wood"
     },
     {
-      "question": "Approximately how many Apple I personal computers were created?",
+      "question": "What is the official language of Brazil?",
       "options": [
-        "200",
-        "500",
-        "1000",
-        "100"
+        "English",
+        "Spanish",
+        "Brazilian",
+        "Portuguese"
       ],
-      "answer": "200",
-      "category": "Science: Computers",
-      "explanation": "Correct answer: 200"
+      "answer": "Portuguese",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: Portuguese"
     },
     {
-      "question": "What Touhou Project character's first ever appearance was as a midboss in the eighth game, Imperishable Night?",
+      "question": "Johnny Cash did a cover of this song written by lead singer of Nine Inch Nails, Trent Reznor.",
       "options": [
-        "Kaguya Houraisan",
-        "Rumia",
-        "Mystia Lorelei",
-        "Tewi Inaba"
+        "Hurt",
+        "A Warm Place",
+        "Closer",
+        "Big Man with a Gun"
       ],
-      "answer": "Tewi Inaba",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Tewi Inaba"
+      "answer": "Hurt",
+      "category": "Entertainment: Music",
+      "explanation": "Correct answer: Hurt"
     },
     {
-      "question": "In what year did the anime adaptation of \"March Comes In Like A Lion\" air?",
+      "question": "In addition to his career as an astrologer and \"prophet\", Nostradamus published a 1555 treatise that included a section on what?",
       "options": [
-        "2016",
-        "2017",
-        "2018",
-        "2015"
+        "Teaching parrots to talk",
+        "Digging graves",
+        "Cheating at card games",
+        "Making jams and jellies"
       ],
-      "answer": "2016",
-      "category": "Entertainment: Cartoon & Animations",
-      "explanation": "Correct answer: 2016"
+      "answer": "Making jams and jellies",
+      "category": "History",
+      "explanation": "Correct answer: Making jams and jellies"
+    },
+    {
+      "question": "Which of the following tabletop games is the oldest?",
+      "options": [
+        "Shogi",
+        "Chess",
+        "Mahjong",
+        "Go"
+      ],
+      "answer": "Go",
+      "category": "Entertainment: Board Games",
+      "explanation": "Correct answer: Go"
     }
   ],
-  "quiz_updated_at": "2026-12-06T05:19:37.143491+00:00",
+  "quiz_updated_at": "2026-12-07T05:30:40.248958+00:00",
   "debrief": "",
   "concept": {
     "title": "",
