@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "Who painted \"American Gothic\"?",
+      "question": "What comes after a Million, a Billion, and a Trillion?",
       "options": [
-        "Anita Malfatti",
-        "Marc Chagall",
-        "Pablo Picasso",
-        "Grant Wood"
+        "Sextillion",
+        "Quintillion",
+        "Septillion",
+        "Quadrillion"
       ],
-      "answer": "Grant Wood",
-      "category": "Art",
-      "explanation": "Correct answer: Grant Wood"
+      "answer": "Quadrillion",
+      "category": "Science: Mathematics",
+      "explanation": "Correct answer: Quadrillion"
     },
     {
-      "question": "What is the official language of Brazil?",
+      "question": "Which of the following Japanese islands is the biggest?",
       "options": [
-        "English",
-        "Spanish",
-        "Brazilian",
-        "Portuguese"
+        "Kyushu",
+        "Shikoku",
+        "Hokkaido",
+        "Honshu"
       ],
-      "answer": "Portuguese",
-      "category": "General Knowledge",
-      "explanation": "Correct answer: Portuguese"
+      "answer": "Honshu",
+      "category": "Geography",
+      "explanation": "Correct answer: Honshu"
     },
     {
-      "question": "Johnny Cash did a cover of this song written by lead singer of Nine Inch Nails, Trent Reznor.",
+      "question": "What country is Sean Matsuda from in Street Fighter?",
       "options": [
-        "Hurt",
-        "A Warm Place",
-        "Closer",
-        "Big Man with a Gun"
+        "Japan",
+        "UK",
+        "Brazil",
+        "USA"
       ],
-      "answer": "Hurt",
-      "category": "Entertainment: Music",
-      "explanation": "Correct answer: Hurt"
+      "answer": "Brazil",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Brazil"
     },
     {
-      "question": "In addition to his career as an astrologer and \"prophet\", Nostradamus published a 1555 treatise that included a section on what?",
+      "question": "The ancient Roman god of war was commonly known as which of the following?",
       "options": [
-        "Teaching parrots to talk",
-        "Digging graves",
-        "Cheating at card games",
-        "Making jams and jellies"
+        "Ares",
+        "Juno",
+        "Mars",
+        "Jupiter"
       ],
-      "answer": "Making jams and jellies",
+      "answer": "Mars",
+      "category": "Mythology",
+      "explanation": "Correct answer: Mars"
+    },
+    {
+      "question": "What is the name of the famous Apache leader who died in 1909 at the age of 70?",
+      "options": [
+        "Sitting Bull",
+        "Crazy Horse",
+        "Geronimo",
+        "Red Cloud"
+      ],
+      "answer": "Geronimo",
       "category": "History",
-      "explanation": "Correct answer: Making jams and jellies"
-    },
-    {
-      "question": "Which of the following tabletop games is the oldest?",
-      "options": [
-        "Shogi",
-        "Chess",
-        "Mahjong",
-        "Go"
-      ],
-      "answer": "Go",
-      "category": "Entertainment: Board Games",
-      "explanation": "Correct answer: Go"
+      "explanation": "Correct answer: Geronimo"
     }
   ],
-  "quiz_updated_at": "2026-12-07T05:30:40.248958+00:00",
+  "quiz_updated_at": "2026-12-08T05:20:23.426469+00:00",
   "debrief": "",
   "concept": {
     "title": "",
