@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "What comes after a Million, a Billion, and a Trillion?",
+      "question": "In the Magic: The Gathering universe, which plane does the Homelands expansion take place in?",
       "options": [
-        "Sextillion",
-        "Quintillion",
-        "Septillion",
-        "Quadrillion"
+        "Tazeem",
+        "Llanowar",
+        "Bant",
+        "Ulgrotha"
       ],
-      "answer": "Quadrillion",
-      "category": "Science: Mathematics",
-      "explanation": "Correct answer: Quadrillion"
+      "answer": "Ulgrotha",
+      "category": "Entertainment: Books",
+      "explanation": "Correct answer: Ulgrotha"
     },
     {
-      "question": "Which of the following Japanese islands is the biggest?",
+      "question": "In the show \"Fat Albert and the Cosby Kids\", what is the name of the characters' fictional gang?",
       "options": [
-        "Kyushu",
-        "Shikoku",
-        "Hokkaido",
-        "Honshu"
+        "The Junkyard Gang",
+        "The Scrapyard Seven",
+        "The Rotten Posse",
+        "The Trash Troupe"
       ],
-      "answer": "Honshu",
-      "category": "Geography",
-      "explanation": "Correct answer: Honshu"
+      "answer": "The Junkyard Gang",
+      "category": "Entertainment: Cartoon & Animations",
+      "explanation": "Correct answer: The Junkyard Gang"
     },
     {
-      "question": "What country is Sean Matsuda from in Street Fighter?",
+      "question": "Which of the four empires in  Eve Online was the first to achieve faster than light travel?",
       "options": [
-        "Japan",
-        "UK",
-        "Brazil",
-        "USA"
+        "Amarr Empire",
+        "Caldari State",
+        "Gallente Federation",
+        "Minmatar Republic"
       ],
-      "answer": "Brazil",
+      "answer": "Amarr Empire",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Brazil"
+      "explanation": "Correct answer: Amarr Empire"
     },
     {
-      "question": "The ancient Roman god of war was commonly known as which of the following?",
+      "question": "What musician made the song \"F**kin` Perfect\" in 2010?",
       "options": [
-        "Ares",
-        "Juno",
-        "Mars",
-        "Jupiter"
+        "Adam lambert",
+        "Koven",
+        "P!nk",
+        "Mitis"
       ],
-      "answer": "Mars",
-      "category": "Mythology",
-      "explanation": "Correct answer: Mars"
+      "answer": "P!nk",
+      "category": "Entertainment: Music",
+      "explanation": "Correct answer: P!nk"
     },
     {
-      "question": "What is the name of the famous Apache leader who died in 1909 at the age of 70?",
+      "question": "Of which 90s boy band was Justin Timberlake a member?",
       "options": [
-        "Sitting Bull",
-        "Crazy Horse",
-        "Geronimo",
-        "Red Cloud"
+        "Backstreet Boys",
+        "*NSYNC",
+        "Boyzone",
+        "Westlife"
       ],
-      "answer": "Geronimo",
-      "category": "History",
-      "explanation": "Correct answer: Geronimo"
+      "answer": "*NSYNC",
+      "category": "Entertainment: Music",
+      "explanation": "Correct answer: *NSYNC"
     }
   ],
-  "quiz_updated_at": "2026-12-08T05:20:23.426469+00:00",
+  "quiz_updated_at": "2026-12-09T05:52:18.186172+00:00",
   "debrief": "",
   "concept": {
     "title": "",
