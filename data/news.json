@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "In the Magic: The Gathering universe, which plane does the Homelands expansion take place in?",
+      "question": "How many rooms are there, not including the hallways and the set of stairs, in the board game \"Clue\"?",
       "options": [
-        "Tazeem",
-        "Llanowar",
-        "Bant",
-        "Ulgrotha"
+        "10",
+        "1",
+        "9",
+        "6"
       ],
-      "answer": "Ulgrotha",
-      "category": "Entertainment: Books",
-      "explanation": "Correct answer: Ulgrotha"
+      "answer": "9",
+      "category": "Entertainment: Board Games",
+      "explanation": "Correct answer: 9"
     },
     {
-      "question": "In the show \"Fat Albert and the Cosby Kids\", what is the name of the characters' fictional gang?",
+      "question": "Which character was played by Dustin Diamond in the sitcom 'Saved by the Bell'?",
       "options": [
-        "The Junkyard Gang",
-        "The Scrapyard Seven",
-        "The Rotten Posse",
-        "The Trash Troupe"
+        "Screech",
+        "Mr. Belding",
+        "A.C. Slater",
+        "Zack"
       ],
-      "answer": "The Junkyard Gang",
-      "category": "Entertainment: Cartoon & Animations",
-      "explanation": "Correct answer: The Junkyard Gang"
+      "answer": "Screech",
+      "category": "Entertainment: Television",
+      "explanation": "Correct answer: Screech"
     },
     {
-      "question": "Which of the four empires in  Eve Online was the first to achieve faster than light travel?",
+      "question": "In the video game series \"Disgaea\", what word does the character Prinny have to include in all sentences they speak?",
       "options": [
-        "Amarr Empire",
-        "Caldari State",
-        "Gallente Federation",
-        "Minmatar Republic"
+        "\"Boom\"",
+        "\"Master\"",
+        "\"Plip\"",
+        "\"Dood\""
       ],
-      "answer": "Amarr Empire",
+      "answer": "\"Dood\"",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Amarr Empire"
+      "explanation": "Correct answer: \"Dood\""
     },
     {
-      "question": "What musician made the song \"F**kin` Perfect\" in 2010?",
+      "question": "Which of these Disney classics was released in 1970?",
       "options": [
-        "Adam lambert",
-        "Koven",
-        "P!nk",
-        "Mitis"
+        "The Fox and the Hound",
+        "The Aristocats",
+        "The Little Mermaid",
+        "One Hundred and One Dalmatians"
       ],
-      "answer": "P!nk",
-      "category": "Entertainment: Music",
-      "explanation": "Correct answer: P!nk"
+      "answer": "The Aristocats",
+      "category": "Entertainment: Film",
+      "explanation": "Correct answer: The Aristocats"
     },
     {
-      "question": "Of which 90s boy band was Justin Timberlake a member?",
+      "question": "Who is the horror manga artist who made Uzumaki?",
       "options": [
-        "Backstreet Boys",
-        "*NSYNC",
-        "Boyzone",
-        "Westlife"
+        "Sui Ishida",
+        "Junji Ito",
+        "Shintaro Kago",
+        "Kazuo Umezu"
       ],
-      "answer": "*NSYNC",
-      "category": "Entertainment: Music",
-      "explanation": "Correct answer: *NSYNC"
+      "answer": "Junji Ito",
+      "category": "Entertainment: Japanese Anime & Manga",
+      "explanation": "Correct answer: Junji Ito"
     }
   ],
-  "quiz_updated_at": "2026-12-09T05:52:18.186172+00:00",
+  "quiz_updated_at": "2026-12-10T05:58:15.295732+00:00",
   "debrief": "",
   "concept": {
     "title": "",
