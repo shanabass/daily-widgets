@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "How many rooms are there, not including the hallways and the set of stairs, in the board game \"Clue\"?",
+      "question": "What was the third country to have a McDonald's restaurant?",
       "options": [
-        "10",
-        "1",
-        "9",
-        "6"
+        "Australia",
+        "Japan",
+        "France",
+        "Costa Rica"
       ],
-      "answer": "9",
-      "category": "Entertainment: Board Games",
-      "explanation": "Correct answer: 9"
+      "answer": "Costa Rica",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: Costa Rica"
     },
     {
-      "question": "Which character was played by Dustin Diamond in the sitcom 'Saved by the Bell'?",
+      "question": "Which of these characters is NOT a boss in Crash Bash?",
       "options": [
-        "Screech",
-        "Mr. Belding",
-        "A.C. Slater",
-        "Zack"
+        "Papu Papu",
+        "Komodo brothers",
+        "Ripper Roo",
+        "Nitros Oxide"
       ],
-      "answer": "Screech",
-      "category": "Entertainment: Television",
-      "explanation": "Correct answer: Screech"
-    },
-    {
-      "question": "In the video game series \"Disgaea\", what word does the character Prinny have to include in all sentences they speak?",
-      "options": [
-        "\"Boom\"",
-        "\"Master\"",
-        "\"Plip\"",
-        "\"Dood\""
-      ],
-      "answer": "\"Dood\"",
+      "answer": "Ripper Roo",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: \"Dood\""
+      "explanation": "Correct answer: Ripper Roo"
     },
     {
-      "question": "Which of these Disney classics was released in 1970?",
+      "question": "When was the iPhone released?",
       "options": [
-        "The Fox and the Hound",
-        "The Aristocats",
-        "The Little Mermaid",
-        "One Hundred and One Dalmatians"
+        "2005",
+        "2007",
+        "2006",
+        "2004"
       ],
-      "answer": "The Aristocats",
-      "category": "Entertainment: Film",
-      "explanation": "Correct answer: The Aristocats"
+      "answer": "2007",
+      "category": "Science: Gadgets",
+      "explanation": "Correct answer: 2007"
     },
     {
-      "question": "Who is the horror manga artist who made Uzumaki?",
+      "question": "What was Daft Punk's first studio album?",
       "options": [
-        "Sui Ishida",
-        "Junji Ito",
-        "Shintaro Kago",
-        "Kazuo Umezu"
+        "Homework",
+        "Random Access Memories",
+        "Human After All",
+        "Discovery"
       ],
-      "answer": "Junji Ito",
-      "category": "Entertainment: Japanese Anime & Manga",
-      "explanation": "Correct answer: Junji Ito"
+      "answer": "Homework",
+      "category": "Entertainment: Music",
+      "explanation": "Correct answer: Homework"
+    },
+    {
+      "question": "In networking, what does OSPF stand for?",
+      "options": [
+        "Order Sense Ping Find",
+        "Open Shortest Path First",
+        "Open Signal Path Finder",
+        "Order State Part First"
+      ],
+      "answer": "Open Shortest Path First",
+      "category": "Science: Computers",
+      "explanation": "Correct answer: Open Shortest Path First"
     }
   ],
-  "quiz_updated_at": "2026-12-10T05:58:15.295732+00:00",
+  "quiz_updated_at": "2026-12-11T05:56:10.284291+00:00",
   "debrief": "",
   "concept": {
     "title": "",
