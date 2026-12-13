@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "The 2010 song \"Eenie Meenie\" was a collaboration between which two popular artists?",
+      "question": "Which German city does the map \"Clubhouse\" in \"Tom Clancy's Rainbow Six Siege\" take place in?",
       "options": [
-        "Sean Kingston & Justin Bieber",
-        "Eminem & Rihanna",
-        "Lady Gaga & Beyoncé",
-        "Usher & Pitbull"
+        "Munich",
+        "Hamburg",
+        "Hannover",
+        "Berlin"
       ],
-      "answer": "Sean Kingston & Justin Bieber",
+      "answer": "Hannover",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Hannover"
+    },
+    {
+      "question": "During World War 2, with tank was the most fear by the allies?",
+      "options": [
+        "PanzerKampfwagen V Panther",
+        "Mks Matilda II",
+        "Marder III",
+        "PanzerKampfwagen VI Tiger "
+      ],
+      "answer": "PanzerKampfwagen V Panther",
+      "category": "Vehicles",
+      "explanation": "Correct answer: PanzerKampfwagen V Panther"
+    },
+    {
+      "question": "'I'm never gonna dance again, guilty feet have got no rhythm' were lyrics from which Wham! hit single?",
+      "options": [
+        "Everything She Wants",
+        "Careless Whisper",
+        "Last Christmas",
+        "Wake Me Up Before You Go-Go"
+      ],
+      "answer": "Careless Whisper",
       "category": "Entertainment: Music",
-      "explanation": "Correct answer: Sean Kingston & Justin Bieber"
+      "explanation": "Correct answer: Careless Whisper"
     },
     {
-      "question": "The towns of Brugelette, Arlon and Ath are located in which country?",
+      "question": "In \"Xenoblade Chronicles 2\", Which party member cannot use normal blades?",
       "options": [
-        "Luxembourg",
-        "France",
-        "Andorra",
-        "Belgium"
+        "Tora",
+        "Zeke",
+        "Nia",
+        "Rex"
       ],
-      "answer": "Belgium",
-      "category": "Geography",
-      "explanation": "Correct answer: Belgium"
+      "answer": "Tora",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Tora"
     },
     {
-      "question": "Which one of these countries was NOT in the Central Powers during WWI?",
+      "question": "Which poet wrote \"The Ballad of Reading Gaol\" whilst imprisoned for being gay?",
       "options": [
-        "Germany",
-        "Austria-Hungary",
-        "Turkey",
-        "Spain"
+        "William Blake",
+        "Oscar Wilde",
+        "Lord Byron",
+        "Wilfred Owen"
       ],
-      "answer": "Spain",
-      "category": "History",
-      "explanation": "Correct answer: Spain"
-    },
-    {
-      "question": "Peter Jackson's film series \"The Lord of the Rings\" was shot entirely in which country?",
-      "options": [
-        "Iceland",
-        "Canada",
-        "New Zealand",
-        "Scotland"
-      ],
-      "answer": "New Zealand",
-      "category": "Entertainment: Film",
-      "explanation": "Correct answer: New Zealand"
-    },
-    {
-      "question": "In what year did the First World War end?",
-      "options": [
-        "1916",
-        "1914",
-        "1912",
-        "1918"
-      ],
-      "answer": "1918",
-      "category": "History",
-      "explanation": "Correct answer: 1918"
+      "answer": "Oscar Wilde",
+      "category": "Entertainment: Books",
+      "explanation": "Correct answer: Oscar Wilde"
     }
   ],
-  "quiz_updated_at": "2026-12-12T05:47:14.499425+00:00",
+  "quiz_updated_at": "2026-12-13T06:17:57.722180+00:00",
   "debrief": "",
   "concept": {
     "title": "",
