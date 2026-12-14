@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "Which German city does the map \"Clubhouse\" in \"Tom Clancy's Rainbow Six Siege\" take place in?",
+      "question": "Which of the following characters is NOT playable in \"Resident Evil 6\"?",
       "options": [
-        "Munich",
-        "Hamburg",
-        "Hannover",
-        "Berlin"
+        "Sherry Birkin",
+        "Jill Valentine",
+        "Helena Harper",
+        "Chris Redfield"
       ],
-      "answer": "Hannover",
+      "answer": "Jill Valentine",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Hannover"
+      "explanation": "Correct answer: Jill Valentine"
     },
     {
-      "question": "During World War 2, with tank was the most fear by the allies?",
+      "question": "What's the name of Batman's parents?",
       "options": [
-        "PanzerKampfwagen V Panther",
-        "Mks Matilda II",
-        "Marder III",
-        "PanzerKampfwagen VI Tiger "
+        "Todd & Mira",
+        "Jason & Sarah",
+        "Thomas & Martha",
+        "Joey & Jackie"
       ],
-      "answer": "PanzerKampfwagen V Panther",
-      "category": "Vehicles",
-      "explanation": "Correct answer: PanzerKampfwagen V Panther"
+      "answer": "Thomas & Martha",
+      "category": "Entertainment: Comics",
+      "explanation": "Correct answer: Thomas & Martha"
     },
     {
-      "question": "'I'm never gonna dance again, guilty feet have got no rhythm' were lyrics from which Wham! hit single?",
+      "question": "What is the collective noun for a group of crows?",
       "options": [
-        "Everything She Wants",
-        "Careless Whisper",
-        "Last Christmas",
-        "Wake Me Up Before You Go-Go"
+        "Gaggle",
+        "Pack",
+        "Herd",
+        "Murder"
       ],
-      "answer": "Careless Whisper",
+      "answer": "Murder",
+      "category": "Animals",
+      "explanation": "Correct answer: Murder"
+    },
+    {
+      "question": "Which of these is not an Ed Sheeran album?",
+      "options": [
+        "X",
+        "+",
+        "÷",
+        "-"
+      ],
+      "answer": "-",
       "category": "Entertainment: Music",
-      "explanation": "Correct answer: Careless Whisper"
+      "explanation": "Correct answer: -"
     },
     {
-      "question": "In \"Xenoblade Chronicles 2\", Which party member cannot use normal blades?",
+      "question": "What is the canonical name of the Persona 4 protagonist?",
       "options": [
-        "Tora",
-        "Zeke",
-        "Nia",
-        "Rex"
+        "Nagito Komaeda",
+        "Soji Seta",
+        "Minato Arisato",
+        "Yu Narukami"
       ],
-      "answer": "Tora",
+      "answer": "Yu Narukami",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Tora"
-    },
-    {
-      "question": "Which poet wrote \"The Ballad of Reading Gaol\" whilst imprisoned for being gay?",
-      "options": [
-        "William Blake",
-        "Oscar Wilde",
-        "Lord Byron",
-        "Wilfred Owen"
-      ],
-      "answer": "Oscar Wilde",
-      "category": "Entertainment: Books",
-      "explanation": "Correct answer: Oscar Wilde"
+      "explanation": "Correct answer: Yu Narukami"
     }
   ],
-  "quiz_updated_at": "2026-12-13T06:17:57.722180+00:00",
+  "quiz_updated_at": "2026-12-14T06:06:45.075057+00:00",
   "debrief": "",
   "concept": {
     "title": "",
