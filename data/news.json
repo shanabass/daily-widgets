@@ -1,112 +1,112 @@
 {
   "title": "The Morning Brief",
   "status": "rss_ready",
-  "updated_at": "2026-12-11T05:44:31.549514+00:00",
+  "updated_at": "2026-12-14T05:54:49.002541+00:00",
   "headlines": [
     {
-      "title": "Who is Time Person of The Year Dario Amodei?",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T04:44:15+00:00",
-      "summary": "It comes as advances made by AI are triggering increased concerns about the technology."
-    },
-    {
-      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T04:22:31+00:00",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump."
-    },
-    {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T04:17:38+00:00",
-      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
-    },
-    {
-      "title": "En Israël, Gadi Eisenkot devient Premier ministre et veut tourner la page Netanyahu",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/moyen-orient/20261211-israel-gadi-eisenkot-devient-premier-ministre-tourner-page-netanyahu",
-      "published_at": "2026-12-11T03:39:53+00:00",
-      "summary": "Le Parlement israélien a accordé sa confiance à Gadi Eisenkot jeudi. Le nouveau Premier ministre rassemble des partis allant de la gauche à la droite nationaliste, en passant par des ultra-orthodoxes. Il déloge Benjamin Netanyahu, 77 ans, dont 19 ans à la tête d'un gouvernement depuis 1996."
-    },
-    {
-      "title": "Ukraine en direct : le chef de la diplomatie française appelle Pékin à aider à éviter une \"escalade\"",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/europe/20261211-en-direct-ukraine-russie-frappes-zelensky-poutine-chine",
-      "published_at": "2026-12-11T03:23:48+00:00",
-      "summary": "Le ministre français des Affaires étrangères Jean-Noël Barrot a appelé vendredi à Pékin la Chine à aider à éviter une \"escalade\" dans la guerre en Ukraine. Le président ukrainien Volodymyr Zelensky a indiqué jeudi soir que la Russie avait frappé Kiev et Dnipro avec 16 missiles balistiques et touché d'autres villes ukrainiennes quelques heures après"
-    },
-    {
-      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T03:11:04+00:00",
-      "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami."
-    },
-    {
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T02:42:20+00:00",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T04:45:19+00:00",
+      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
     },
     {
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T00:42:04+00:00",
-      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week."
-    },
-    {
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T00:12:22+00:00",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
-    },
-    {
-      "title": "Why packaging is becoming collectable",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T00:02:31+00:00",
-      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online."
-    },
-    {
-      "title": "Should you always go to work socials?",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T00:01:36+00:00",
-      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion."
-    },
-    {
-      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T00:00:21+00:00",
-      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing."
-    },
-    {
-      "title": "Israël : la fin de l'ère Netanyahu ?",
+      "title": "En direct : l'Iran dit avoir ciblé au Koweït un centre de contrôle de drones américains",
       "source": "France 24",
-      "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261210-eisenkot-le-fin-de-l-%C3%A8re-netanyahu",
-      "published_at": "2026-12-10T23:53:34+00:00",
-      "summary": "Pressenti pour accéder au poste de Premier ministre israélien, l’ancien général Gadi Eisenkot a affiché, jeudi devant le Parlement, sa fermeté à l’égard de l’Iran et du Hamas. Il a également promis d’œuvrer à \"guérir\" une société profondément fracturée. Son intervention a été marquée par de vives interruptions, conduisant à l’exclusion de deux dépu"
+      "url": "https://www.france24.com/fr/moyen-orient/20261214-en-direct-iran-cible-koweit-centre-controle-drones-americains-gaza-israel",
+      "published_at": "2026-12-14T04:24:06+00:00",
+      "summary": "Les Gardiens iraniens de la révolution ont attaqué un centre de communication sur la base aérienne Ali Al ‌Salem au Koweït servant à guider ‌les drones de l'armée américaine, a rapporté l'agence de presse officielle iranienne Irna dans la nuit de ‌dimanche à lundi. Il s'agit de la première attaque ‌iranienne signalée au Koweït depuis plusieurs sema"
     },
     {
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T23:43:05+00:00",
-      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market."
-    },
-    {
-      "title": "Mondial féminin : 61 ans de retard sur les hommes",
+      "title": "Un séisme de 5,8 fait des dizaines de morts dans le nord-ouest de la Chine",
       "source": "France 24",
-      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261210-mondial-f%C3%A9minin-61-ans-de-retard-sur-les-hommes",
-      "published_at": "2026-12-10T23:21:52+00:00",
-      "summary": "Demain, à 17 h 30, heure de Paris, les Françaises vont découvrir leurs adversaires pour la Coupe du monde 2027. Le tournoi aura lieu l’été prochain au Brésil, le tirage se fait d’ailleurs à Rio. Depuis la création de ce sport au milieu du XIXe siècle, les femmes ont toujours joué au football, mais il fallu attendre longtemps pour que les athlètes f"
+      "url": "https://www.france24.com/fr/asie-pacifique/20261214-chine-seisme-tremblement-de-terre-5-8-morts-blesses-gansu",
+      "published_at": "2026-12-14T04:09:12+00:00",
+      "summary": "Un tremblement de terre est survenu lundi à l'aube dans le nord-ouest de la Chine, faisant au moins 61 morts et des dizaines de blessés. Le président Xi Jinping, actuellement aux États-Unis pour le G20, a ordonné que \"tout soit mis en œuvre\" pour secourir les sinistrés, dans une région recouverte de neige."
+    },
+    {
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T03:42:45+00:00",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
+    },
+    {
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T01:18:38+00:00",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
+    },
+    {
+      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T01:08:02+00:00",
+      "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\"."
+    },
+    {
+      "title": "Le sommet du G20 s'ouvre à Miami sous haute sécurité, la Maison Blanche tempère les attentes",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-le-sommet-du-g20-s-ouvre-%C3%A0-miami-sous-haute-s%C3%A9curit%C3%A9-la-maison-blanche-temp%C3%A8re-les-attentes",
+      "published_at": "2026-12-14T00:35:40+00:00",
+      "summary": "Donald Trump accueille à partir de lundi le sommet du G20, en présence notamment de Xi Jinping, Lula ou encore Emmanuel Macron. Le président russe Vladimir Poutine, lui, participera par visioconférence, tandis que son homologue ukrainien Volodymyr Zelensky n'a pas été invité. La Maison Blanche a d'ores et déjà prévenu qu'il ne fallait pas s'attendr"
+    },
+    {
+      "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T00:01:45+00:00",
+      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward."
+    },
+    {
+      "title": "Should India's bank customers be worried about their money?",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-13T23:34:11+00:00",
+      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards."
+    },
+    {
+      "title": "Présidentielle 2027 : \"Pour l'instant David Lisnard a tout intérêt à rester flou\"",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-pr%C3%A9sidentielle-2027-pour-l-instant-david-lisnard-a-tout-int%C3%A9r%C3%AAt-%C3%A0-rester-flou",
+      "published_at": "2026-12-13T23:31:55+00:00",
+      "summary": "Dans Présidentielle 2027, nos invités Emilie Zapalski, Stéphane Vernay et Richard Werly reviennent sur le premier grand meeting de campagne de David Lisnard à Lyon. Ils commentent également le déplacement de Jean-Luc Mélenchon et Marine Le Pen dans les outre-mer."
+    },
+    {
+      "title": "A Table ! Un repas de Noël avec le chef étoilé Jean-François Rouquette",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-a-table-un-repas-de-no%C3%ABl-avec-le-chef-%C3%A9toil%C3%A9-jean-fran%C3%A7ois-rouquette",
+      "published_at": "2026-12-13T23:19:06+00:00",
+      "summary": "A l'occasion des fêtes de fin d'année, France 24 reçoit le chef étoilé Jean-François Rouquette. Il officie depuis près de 20 ans dans le restaurant gastronomique du Park Hyatt, Pur'. Aujourd'hui il nous livre quelques secrets de cuisine."
+    },
+    {
+      "title": "VTT : il danse avec la peur ! Nicolas Fleury saute sur les toits de Paris",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-vtt-il-danse-avec-la-peur-nicolas-fleury-saute-sur-les-toits-de-paris",
+      "published_at": "2026-12-13T23:13:57+00:00",
+      "summary": "L'ancien champion du monde junior de VTT Trial Nicolas Fleury a réalisé un défi exceptionnel: sauter sur les toits de Paris avec son VTT, 26 mètres au-dessus du vide. Un exploit qu'il raconte dans son film \"Danse avec la peur\". Il ouvre une réflexion sur la capacité de cette émotion à nous guider dans la bonne direction, vers les chapitres de vie q"
+    },
+    {
+      "title": "Bruno Braquehais, le photographe de la Commune",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-bruno-braquehais-premier-photoreporter-photojournaliste-photographe-commune-paris-france-photographie-histoire-culture-prime",
+      "published_at": "2026-12-13T23:08:02+00:00",
+      "summary": "Il a produit les photographies les plus célèbres de l’un des plus grands événements de l’Histoire de France. Voici Bruno Braquehais, premier photoreporter français, et témoin de la Commune."
+    },
+    {
+      "title": "70ème sommet ordinaire de la CEDEAO",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261213-70%C3%A8me-sommet-ordinaire-de-la-cedeao",
+      "published_at": "2026-12-13T23:04:21+00:00",
+      "summary": "Dans le journal de l'afrique ce soir, les dirigeants ouest-africains sont réunis à Abuja pour le 70ème sommet de la CEDEAO. Aussi, ce 13 décembre marque le triste anniversaire des 28 ans de l'assassinat du journaliste burkinabé Norbert Zongo. Et enfin quel bilan pour Adama Barrow apreès 10 ans au pouvoir ?"
+    },
+    {
+      "title": "\"Il fait du bien\" : à Lyon, le pari libéral de David Lisnard séduit les déçus de LR",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/france/20261213-il-se-passe-quelque-chose-lyon-electeurs-de-david-lisnard-veulent-croire-nouvel-espoir-presidentielle-2027-france",
+      "published_at": "2026-12-13T21:34:44+00:00",
+      "summary": "Le candidat de Nouvelle Énergie David Lisnard a tenu dimanche son premier grand meeting de campagne à Eurexpo, devant près de 15 000 personnes selon les chiffres de son parti. En défendant son projet libéral, le maire de Cannes a voulu faire de cette démonstration un rendez-vous avec ses soutiens. Parmi eux, beaucoup disent retrouver l'espoir en la"
     }
   ],
   "quiz": [
