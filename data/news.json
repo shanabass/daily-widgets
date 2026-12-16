@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "Which of the following characters is NOT playable in \"Resident Evil 6\"?",
+      "question": "Which of these artists has Lil A collaborated with?",
       "options": [
-        "Sherry Birkin",
-        "Jill Valentine",
-        "Helena Harper",
-        "Chris Redfield"
+        "Boonk Gang",
+        "Lil Fortnite",
+        "Lil Pump",
+        "6ix9ine"
       ],
-      "answer": "Jill Valentine",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Jill Valentine"
-    },
-    {
-      "question": "What's the name of Batman's parents?",
-      "options": [
-        "Todd & Mira",
-        "Jason & Sarah",
-        "Thomas & Martha",
-        "Joey & Jackie"
-      ],
-      "answer": "Thomas & Martha",
-      "category": "Entertainment: Comics",
-      "explanation": "Correct answer: Thomas & Martha"
-    },
-    {
-      "question": "What is the collective noun for a group of crows?",
-      "options": [
-        "Gaggle",
-        "Pack",
-        "Herd",
-        "Murder"
-      ],
-      "answer": "Murder",
-      "category": "Animals",
-      "explanation": "Correct answer: Murder"
-    },
-    {
-      "question": "Which of these is not an Ed Sheeran album?",
-      "options": [
-        "X",
-        "+",
-        "÷",
-        "-"
-      ],
-      "answer": "-",
+      "answer": "Lil Fortnite",
       "category": "Entertainment: Music",
-      "explanation": "Correct answer: -"
+      "explanation": "Correct answer: Lil Fortnite"
     },
     {
-      "question": "What is the canonical name of the Persona 4 protagonist?",
+      "question": "Who sang backup vocals on Rockwell's hit 1984 single 'Somebody's Watching Me'?",
       "options": [
-        "Nagito Komaeda",
-        "Soji Seta",
-        "Minato Arisato",
-        "Yu Narukami"
+        "Paul McCartney",
+        "Elton John",
+        "Michael Jackson",
+        "Prince"
       ],
-      "answer": "Yu Narukami",
+      "answer": "Michael Jackson",
+      "category": "Entertainment: Music",
+      "explanation": "Correct answer: Michael Jackson"
+    },
+    {
+      "question": "Who is the only US president to serve two non-consecutive terms in office?",
+      "options": [
+        "Franklin D. Roosevelt",
+        "James K. Polk",
+        "Grover Cleveland",
+        "Thomas Jefferson"
+      ],
+      "answer": "Grover Cleveland",
+      "category": "Politics",
+      "explanation": "Correct answer: Grover Cleveland"
+    },
+    {
+      "question": "What is the name of the largest planet in Kerbal Space Program?",
+      "options": [
+        "Eeloo",
+        "Minmus",
+        "Jool",
+        "Kerbol"
+      ],
+      "answer": "Jool",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Yu Narukami"
+      "explanation": "Correct answer: Jool"
+    },
+    {
+      "question": "In Portal 2, how did CEO of Aperture Science, Cave Johnson, presumably die?",
+      "options": [
+        "Asbestos Poisoning",
+        "Moon Rock Poisoning",
+        "Slipped in the shower",
+        "Accidentally sending a portal to the Moon"
+      ],
+      "answer": "Moon Rock Poisoning",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Moon Rock Poisoning"
     }
   ],
-  "quiz_updated_at": "2026-12-14T06:06:45.075057+00:00",
+  "quiz_updated_at": "2026-12-16T04:55:51.596862+00:00",
   "debrief": "",
   "concept": {
     "title": "",
