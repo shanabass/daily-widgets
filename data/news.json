@@ -1,112 +1,112 @@
 {
   "title": "The Morning Brief",
   "status": "rss_ready",
-  "updated_at": "2026-12-16T04:47:45.728905+00:00",
+  "updated_at": "2026-12-17T04:49:12.428746+00:00",
   "headlines": [
     {
-      "title": "En Haïti, trois soldats salvadoriens trouvent la mort dans un affrontement avec des gangs",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-haiti-trois-soldats-salvadoriens-tues-affrontement-gangs",
-      "published_at": "2026-12-16T03:07:12+00:00",
-      "summary": "L'armée du Salvador, qui a déployé 2 500 militaires en Haïti, a annoncé mardi que de ses trois soldats avaient été tués dans une opération contre des gangs, les premiers morts au combat pour ce contingent."
-    },
-    {
-      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T03:00:46+00:00",
-      "summary": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women."
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T02:34:59+00:00",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T04:43:02+00:00",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
     },
     {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T01:44:27+00:00",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
-    },
-    {
-      "title": "Avant Noël, Cuba annonce une grâce présidentielle pour plus de 700 prisonniers",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-cuba-annonce-grace-presidentielle-700-prisonniers",
-      "published_at": "2026-12-16T01:34:33+00:00",
-      "summary": "La Havane a annoncé mardi, à l'occasion des fêtes de Noël, la remise en liberté avant l'expiration de leur peine de 709 condamnés. Cette troisième vague de grâces de l'année intervient sous pression de Washington, qui impose un blocus pétrolier à l'île et ne cache pas vouloir un changement de régime."
-    },
-    {
-      "title": "Boxe : Imane Khelif réussit son retour sur les rings deux ans après la polémique",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-boxe-imane-khelif-r%C3%A9ussit-son-retour-sur-les-rings-deux-ans-apr%C3%A8s-la-pol%C3%A9mique",
-      "published_at": "2026-12-16T01:02:44+00:00",
-      "summary": "Plus de deux ans après son sacre olympique à Paris, Imane Khelif a réussi son retour à la compétition pour ses débuts professionnels. Une victoire qui ouvre un nouveau chapitre dans sa carrière après une longue période loin des rings et les polémiques qui avaient accompagné son parcours aux JO de Paris 2024. Explications de Sérine Bey."
-    },
-    {
-      "title": "En Saxe-Anhalt, l’AfD met ses premières mesures à l’épreuve du Parlement",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-en-saxe-anhalt-l-afd-met-ses-premi%C3%A8res-mesures-%C3%A0-l-%C3%A9preuve-du-parlement",
-      "published_at": "2026-12-16T00:22:54+00:00",
-      "summary": "Une semaine après l’arrivée au pouvoir d’Ulrich Siegmund, le Parlement régional de Saxe-Anhalt examine plusieurs mesures portées par l’AfD. Le parti veut notamment engager une sortie des accords encadrant l’audiovisuel public et accélérer les expulsions de migrants tenus de quitter le territoire. L’AfD ne disposant pas de la majorité absolue, certa"
-    },
-    {
-      "title": "Hommage à Ginette Kolinka : malgré le refus de la famille, le RN maintient sa présence",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence",
-      "published_at": "2026-12-16T00:21:08+00:00",
-      "summary": "Un hommage national sera rendu jeudi 17 décembre aux Invalides à Ginette Kolinka, survivante d’Auschwitz-Birkenau décédée à l’âge de 101 ans. Sa famille s’oppose à la présence de représentants du Rassemblement national, mais le parti a confirmé qu’il serait représenté lors de la cérémonie. Récit de Nicolas Chamontin."
-    },
-    {
-      "title": "Ukraine-Russie : le plus grand échange de prisonniers depuis le début de la guerre",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-ukraine-russie-le-plus-grand-%C3%A9change-de-prisonniers-depuis-le-d%C3%A9but-de-la-guerre",
-      "published_at": "2026-12-16T00:17:31+00:00",
-      "summary": "La Russie et l’Ukraine ont entamé mardi un échange massif de prisonniers à la frontière biélorusse. Cinq cents Ukrainiens et cinq cents Russes ont été libérés lors d’une première phase, avant un nouveau transfert prévu mercredi concernant plus de 2 000 prisonniers. Pour certains, cette libération marque la fin de plusieurs années de captivité. Réci"
-    },
-    {
-      "title": "Tesco plans grocery deliveries by drone",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T00:16:03+00:00",
-      "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries."
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T03:28:01+00:00",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
     },
     {
-      "title": "Boxe : deux ans après son titre olympique, l'Algérienne Imane Khelif s'impose à Paris",
+      "title": "Essais nucléaires en Algérie : Abdelmadjid Tebboune relance la France sur les indemnisations",
       "source": "France 24",
-      "url": "https://www.france24.com/fr/sports/20261215-boxe-deux-ans-apr%C3%A8s-son-titre-olympique-l-alg%C3%A9rienne-imane-khelif-s-impose-%C3%A0-paris",
-      "published_at": "2026-12-15T23:37:36+00:00",
-      "summary": "Devant un millier de spectateurs à Paris, mardi, la boxeuse algérienne Imane Khelif a battu la Française Elsa Hemat par arrêt de l'arbitre à moins d'une minute de la fin du sixième et dernier round, une décision dénoncée par son adversaire. Imane Khelif n'avait plus combattu depuis son sacre aux JO de Paris 2024, marqués par une campagne de désinfo"
+      "url": "https://www.france24.com/fr/france/20261217-algerie-essais-nucleaires-abdelmadjid-tebboune-relance-france-indemnisations-decontamination",
+      "published_at": "2026-12-17T02:40:47+00:00",
+      "summary": "Le président algérien Abdelmadjid Tebboune a assuré mercredi que \"le temps viendra où l'indemnisation aura lieu\", alors que le gouvernement français a saisi le Conseil constitutionnel après l'adoption d'une loi facilitant l'indemnisation des victimes des essais nucléaires menés en Algérie et en Polynésie entre 1960 et 1996."
     },
     {
-      "title": "Harry Potter sur HBO : Pourquoi la magie ne s'arrête jamais ?",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261215-harry-potter-sur-hbo-pourquoi-la-magie-ne-s-arr%C3%AAte-jamais",
-      "published_at": "2026-12-15T23:34:57+00:00",
-      "summary": "Lunettes rondes, cicatrice en forme d'éclair et baguette magique… Harry Potter s'apprête à faire son grand retour sur nos écrans. L'avant-première mondiale de la nouvelle série de HBO Max aura lieu ce mercredi à Londres, avant sa diffusion à partir du 25 décembre prochain."
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T02:00:49+00:00",
+      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences."
     },
     {
-      "title": "La déclaration finale du G20 ne mentionne pas la guerre en Ukraine",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-la-d%C3%A9claration-finale-du-g20-ne-mentionne-pas-la-guerre-en-ukraine",
-      "published_at": "2026-12-15T23:29:15+00:00",
-      "summary": "Le sommet du G20 organisé près de Miami s’est achevé sur la publication de la \"Déclaration de Doral\", signée par la quasi-totalité des pays membres. Le texte ne mentionne pas la guerre en Ukraine, pourtant largement présente dans les discussions. Les précisions de Matthieu Mabin, envoyé spécial."
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T01:19:32+00:00",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
     },
     {
-      "title": "En RD Congo, la mode se mobilise contre Ebola à la Kivu Fashion Week",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-en-rd-congo-la-mode-se-mobilise-contre-ebola-%C3%A0-la-kivu-fashion-week",
-      "published_at": "2026-12-15T23:14:00+00:00",
-      "summary": "À Goma, dans l’est de la République démocratique du Congo, la 5ᵉ édition de la Kivu Fashion Week a placé la paix, le patrimoine et les racines au cœur de ses défilés. Sur les podiums, plusieurs créateurs ont aussi intégré des messages de sensibilisation à la lutte contre Ebola, dans une région toujours touchée par l’épidémie. La mode devient ainsi "
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:59:09+00:00",
+      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
     },
     {
-      "title": "G20 : Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:18:13+00:00",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+    },
+    {
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:10:30+00:00",
+      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life."
+    },
+    {
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:07:29+00:00",
+      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on."
+    },
+    {
+      "title": "Google paie un milliard de dollars pour solder les poursuites sur l'IA destinée aux jeunes",
       "source": "France 24",
-      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261215-g20-donald-trump-rejette-cat%C3%A9goriquement-toute-forme-de-r%C3%A9gulation-mondiale-de-l-ia",
-      "published_at": "2026-12-15T23:13:39+00:00",
-      "summary": "Donald Trump a exclu, mardi au dernier jour du G20, toute régulation \"mondialiste\" de l'IA, estimant que cette tâche revenait aux pays leaders, États-Unis et Chine, avant de se dire prêt à soutenir des \"garde-fous\" si Pékin faisait de même. Les Européens et l'Australie ont plaidé au contraire pour un encadrement rapide."
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
+      "published_at": "2026-12-16T23:41:38+00:00",
+      "summary": "Google va solder pour un milliard de dollars les poursuites de l'agence américaine de protection des consommateurs, qui lui reprochait d'avoir intégré par défaut des fonctionnalités d'IA à son moteur de recherche pour les élèves aux États-Unis. Les écoles et les parents auront accès à une version sans \"AI Overviews\" ni \"AI Mode\"."
+    },
+    {
+      "title": "Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain",
+      "published_at": "2026-12-16T23:15:29+00:00",
+      "summary": "Le Renseignement canadien a affirmé lundi que des fusillades depuis des véhicules, menées cette année contre des commerces juifs, des synagogues et le consulat américain à Toronto, portent la marque de modes d'action iraniens, et que des projets d'attaques meurtrières liés à Téhéran ont été déjoués."
+    },
+    {
+      "title": "G20 : Donald Trump a-t-il insulté Emmanuel Macron et humilié Andy Burnham ?",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261216-g20-donald-trump-a-t-il-insult%C3%A9-emmanuel-macron-et-humili%C3%A9-andy-burnham",
+      "published_at": "2026-12-16T22:39:22+00:00",
+      "summary": "Alors que le sommet du G20 organisé par les États-Unis s’est clôturé par une déclaration finale muette sur le climat et la guerre en Ukraine, deux polémiques virales enflamment les réseaux sociaux. Donald Trump s'en serait pris directement à Emmanuel Macron lors du dîner de gala. En réalité, il s'agit d'images générées par l'IA. Quant au Premier mi"
+    },
+    {
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T22:31:12+00:00",
+      "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\"."
+    },
+    {
+      "title": "L'Espagnol Pablo Hernandez de Cos officiellement nommé à la tête de la BCE",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce",
+      "published_at": "2026-12-16T22:15:45+00:00",
+      "summary": "Les dirigeants européens réunis en sommet lundi ont formellement nommé l'économiste espagnol Pablo Hernandez de Cos à la présidence de la Banque centrale européenne en remplacement de Christine Lagarde. Ils ont aussi approuvé l'entrée au directoire de la BCE de la Française Laurence Boone et de l'Allemand Markus Brunnermeier."
+    },
+    {
+      "title": "Latvian security guard jailed for spying for Russia",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T22:15:30+00:00",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences."
     }
   ],
   "quiz": [
