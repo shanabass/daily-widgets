@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "Which of these artists has Lil A collaborated with?",
+      "question": "In which order do you need to hit some Deku Scrubs to open the first boss door in \"Ocarina of Time\"?",
       "options": [
-        "Boonk Gang",
-        "Lil Fortnite",
-        "Lil Pump",
-        "6ix9ine"
+        "1, 2, 3",
+        "2, 1, 3",
+        "2, 3, 1",
+        "1, 3, 2"
       ],
-      "answer": "Lil Fortnite",
-      "category": "Entertainment: Music",
-      "explanation": "Correct answer: Lil Fortnite"
-    },
-    {
-      "question": "Who sang backup vocals on Rockwell's hit 1984 single 'Somebody's Watching Me'?",
-      "options": [
-        "Paul McCartney",
-        "Elton John",
-        "Michael Jackson",
-        "Prince"
-      ],
-      "answer": "Michael Jackson",
-      "category": "Entertainment: Music",
-      "explanation": "Correct answer: Michael Jackson"
-    },
-    {
-      "question": "Who is the only US president to serve two non-consecutive terms in office?",
-      "options": [
-        "Franklin D. Roosevelt",
-        "James K. Polk",
-        "Grover Cleveland",
-        "Thomas Jefferson"
-      ],
-      "answer": "Grover Cleveland",
-      "category": "Politics",
-      "explanation": "Correct answer: Grover Cleveland"
-    },
-    {
-      "question": "What is the name of the largest planet in Kerbal Space Program?",
-      "options": [
-        "Eeloo",
-        "Minmus",
-        "Jool",
-        "Kerbol"
-      ],
-      "answer": "Jool",
+      "answer": "2, 3, 1",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Jool"
+      "explanation": "Correct answer: 2, 3, 1"
     },
     {
-      "question": "In Portal 2, how did CEO of Aperture Science, Cave Johnson, presumably die?",
+      "question": "What is the correct term for the metal object in between the CPU and the CPU fan within a computer system?",
       "options": [
-        "Asbestos Poisoning",
-        "Moon Rock Poisoning",
-        "Slipped in the shower",
-        "Accidentally sending a portal to the Moon"
+        "CPU Vent",
+        "Heat Vent",
+        "Temperature Decipator",
+        "Heat Sink"
       ],
-      "answer": "Moon Rock Poisoning",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Moon Rock Poisoning"
+      "answer": "Heat Sink",
+      "category": "Science: Computers",
+      "explanation": "Correct answer: Heat Sink"
+    },
+    {
+      "question": "Which of these countries is not a United Nations member state?",
+      "options": [
+        "Montenegro",
+        "Niue",
+        "South Sudan",
+        "Tuvalu"
+      ],
+      "answer": "Niue",
+      "category": "Geography",
+      "explanation": "Correct answer: Niue"
+    },
+    {
+      "question": "What is the largest organ of the human body?",
+      "options": [
+        "large Intestine",
+        "Heart",
+        "Liver",
+        "Skin"
+      ],
+      "answer": "Skin",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: Skin"
+    },
+    {
+      "question": "In the MMO RPG \"Realm of the Mad God\", what dungeon is widely considered to be the most difficult?",
+      "options": [
+        "The Shatter's",
+        "Snake Pit",
+        "The Tomb of the Acient's",
+        "The Puppet Master's Theater"
+      ],
+      "answer": "The Shatter's",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: The Shatter's"
     }
   ],
-  "quiz_updated_at": "2026-12-16T04:55:51.596862+00:00",
+  "quiz_updated_at": "2026-12-17T04:57:59.778917+00:00",
   "debrief": "",
   "concept": {
     "title": "",
