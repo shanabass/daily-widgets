@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "In which order do you need to hit some Deku Scrubs to open the first boss door in \"Ocarina of Time\"?",
+      "question": "As poverty and racial tensions pushed African-Americans out of the southern US, many of them moved north in an event known as what?",
       "options": [
-        "1, 2, 3",
-        "2, 1, 3",
-        "2, 3, 1",
-        "1, 3, 2"
+        "The Harlem Renaissance",
+        "The Resettlement",
+        "The Great Migration",
+        "The Great Awakening"
       ],
-      "answer": "2, 3, 1",
+      "answer": "The Great Migration",
+      "category": "History",
+      "explanation": "Correct answer: The Great Migration"
+    },
+    {
+      "question": "In \"Fallout 4\" which faction is not present in the game?",
+      "options": [
+        "The Institute",
+        "The Minutemen",
+        "The Brotherhood of Steel",
+        "The Enclave"
+      ],
+      "answer": "The Enclave",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: 2, 3, 1"
+      "explanation": "Correct answer: The Enclave"
     },
     {
-      "question": "What is the correct term for the metal object in between the CPU and the CPU fan within a computer system?",
+      "question": "What is Hypernatremia?",
       "options": [
-        "CPU Vent",
-        "Heat Vent",
-        "Temperature Decipator",
-        "Heat Sink"
+        "Increase in blood sodium",
+        "Increase in blood glucose",
+        "Decrease in blood potassium",
+        "Decrease in blood iron"
       ],
-      "answer": "Heat Sink",
-      "category": "Science: Computers",
-      "explanation": "Correct answer: Heat Sink"
+      "answer": "Increase in blood sodium",
+      "category": "Science & Nature",
+      "explanation": "Correct answer: Increase in blood sodium"
     },
     {
-      "question": "Which of these countries is not a United Nations member state?",
+      "question": "In which game did the character \"Mario\" make his first appearance?",
       "options": [
-        "Montenegro",
-        "Niue",
-        "South Sudan",
-        "Tuvalu"
+        "Super Mario Land",
+        "Mario Bros.",
+        "Donkey Kong",
+        "Super Mario Bros."
       ],
-      "answer": "Niue",
-      "category": "Geography",
-      "explanation": "Correct answer: Niue"
+      "answer": "Donkey Kong",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Donkey Kong"
     },
     {
-      "question": "What is the largest organ of the human body?",
+      "question": "Leonardo Di Caprio won his first Best Actor Oscar for his performance in which film?",
       "options": [
-        "large Intestine",
-        "Heart",
-        "Liver",
-        "Skin"
+        "The Revenant",
+        "The Wolf Of Wall Street",
+        "Inception",
+        "Shutter Island"
       ],
-      "answer": "Skin",
-      "category": "General Knowledge",
-      "explanation": "Correct answer: Skin"
-    },
-    {
-      "question": "In the MMO RPG \"Realm of the Mad God\", what dungeon is widely considered to be the most difficult?",
-      "options": [
-        "The Shatter's",
-        "Snake Pit",
-        "The Tomb of the Acient's",
-        "The Puppet Master's Theater"
-      ],
-      "answer": "The Shatter's",
-      "category": "General Knowledge",
-      "explanation": "Correct answer: The Shatter's"
+      "answer": "The Revenant",
+      "category": "Entertainment: Film",
+      "explanation": "Correct answer: The Revenant"
     }
   ],
-  "quiz_updated_at": "2026-12-17T04:57:59.778917+00:00",
+  "quiz_updated_at": "2026-12-18T04:58:07.053718+00:00",
   "debrief": "",
   "concept": {
     "title": "",
