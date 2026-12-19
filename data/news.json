@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "As poverty and racial tensions pushed African-Americans out of the southern US, many of them moved north in an event known as what?",
+      "question": "In the show \"Tengen Toppa Gurren Lagann\" what is the name of the character who force everyone to live underground?",
       "options": [
-        "The Harlem Renaissance",
-        "The Resettlement",
-        "The Great Migration",
-        "The Great Awakening"
+        "Kingloname",
+        "King Loname",
+        "Lordgenome",
+        "Lord Genome"
       ],
-      "answer": "The Great Migration",
-      "category": "History",
-      "explanation": "Correct answer: The Great Migration"
+      "answer": "Lordgenome",
+      "category": "Entertainment: Television",
+      "explanation": "Correct answer: Lordgenome"
     },
     {
-      "question": "In \"Fallout 4\" which faction is not present in the game?",
+      "question": "In Star Wars: Republic Commando (2005), what is the name of the squad that you play as?",
       "options": [
-        "The Institute",
-        "The Minutemen",
-        "The Brotherhood of Steel",
-        "The Enclave"
+        "Delta Squad",
+        "Echo Squad",
+        "Alpha Squad",
+        "Omega Squad"
       ],
-      "answer": "The Enclave",
+      "answer": "Delta Squad",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: The Enclave"
+      "explanation": "Correct answer: Delta Squad"
     },
     {
-      "question": "What is Hypernatremia?",
+      "question": "Which of the following is NOT a passive electrical component?",
       "options": [
-        "Increase in blood sodium",
-        "Increase in blood glucose",
-        "Decrease in blood potassium",
-        "Decrease in blood iron"
+        "Inductor",
+        "Transistor",
+        "Resistor",
+        "Capacitor"
       ],
-      "answer": "Increase in blood sodium",
+      "answer": "Transistor",
       "category": "Science & Nature",
-      "explanation": "Correct answer: Increase in blood sodium"
+      "explanation": "Correct answer: Transistor"
     },
     {
-      "question": "In which game did the character \"Mario\" make his first appearance?",
+      "question": "Carcassonne is based on which French town?",
       "options": [
-        "Super Mario Land",
-        "Mario Bros.",
-        "Donkey Kong",
-        "Super Mario Bros."
+        "Marseille",
+        "Carcassonne",
+        "Paris",
+        "Clermont-Ferrand"
       ],
-      "answer": "Donkey Kong",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Donkey Kong"
+      "answer": "Carcassonne",
+      "category": "Entertainment: Board Games",
+      "explanation": "Correct answer: Carcassonne"
     },
     {
-      "question": "Leonardo Di Caprio won his first Best Actor Oscar for his performance in which film?",
+      "question": "In \"Magic: The Gathering\", what instant card has the highest converted mana cost?",
       "options": [
-        "The Revenant",
-        "The Wolf Of Wall Street",
-        "Inception",
-        "Shutter Island"
+        "Vitalizing Wind",
+        " Chant of Vitu-Ghazi",
+        "Blinkmoth Infusion",
+        "Assert Authority"
       ],
-      "answer": "The Revenant",
-      "category": "Entertainment: Film",
-      "explanation": "Correct answer: The Revenant"
+      "answer": "Blinkmoth Infusion",
+      "category": "Entertainment: Board Games",
+      "explanation": "Correct answer: Blinkmoth Infusion"
     }
   ],
-  "quiz_updated_at": "2026-12-18T04:58:07.053718+00:00",
+  "quiz_updated_at": "2026-12-19T04:52:11.639222+00:00",
   "debrief": "",
   "concept": {
     "title": "",
