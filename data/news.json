@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "In the show \"Tengen Toppa Gurren Lagann\" what is the name of the character who force everyone to live underground?",
+      "question": "What are the smallest blood vessels in the human body?",
       "options": [
-        "Kingloname",
-        "King Loname",
-        "Lordgenome",
-        "Lord Genome"
+        "Capillaries",
+        "Arterioles",
+        "Lymphatics",
+        "Veinules"
       ],
-      "answer": "Lordgenome",
-      "category": "Entertainment: Television",
-      "explanation": "Correct answer: Lordgenome"
-    },
-    {
-      "question": "In Star Wars: Republic Commando (2005), what is the name of the squad that you play as?",
-      "options": [
-        "Delta Squad",
-        "Echo Squad",
-        "Alpha Squad",
-        "Omega Squad"
-      ],
-      "answer": "Delta Squad",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Delta Squad"
-    },
-    {
-      "question": "Which of the following is NOT a passive electrical component?",
-      "options": [
-        "Inductor",
-        "Transistor",
-        "Resistor",
-        "Capacitor"
-      ],
-      "answer": "Transistor",
+      "answer": "Capillaries",
       "category": "Science & Nature",
-      "explanation": "Correct answer: Transistor"
+      "explanation": "Correct answer: Capillaries"
     },
     {
-      "question": "Carcassonne is based on which French town?",
+      "question": "Which UK country features a dragon on their flag?",
       "options": [
-        "Marseille",
-        "Carcassonne",
-        "Paris",
-        "Clermont-Ferrand"
+        "Scotland",
+        "Wales",
+        "England",
+        "North Ireland"
       ],
-      "answer": "Carcassonne",
-      "category": "Entertainment: Board Games",
-      "explanation": "Correct answer: Carcassonne"
+      "answer": "Wales",
+      "category": "Geography",
+      "explanation": "Correct answer: Wales"
     },
     {
-      "question": "In \"Magic: The Gathering\", what instant card has the highest converted mana cost?",
+      "question": "What is the name of the machine that fails and essentially dooms mankind in the beginning of the first Half-Life game?",
       "options": [
-        "Vitalizing Wind",
-        " Chant of Vitu-Ghazi",
-        "Blinkmoth Infusion",
-        "Assert Authority"
+        "Dark fusion resonator",
+        "Dark fusion reactor",
+        "Oscillation generator",
+        "Anti-mass spectrometer"
       ],
-      "answer": "Blinkmoth Infusion",
-      "category": "Entertainment: Board Games",
-      "explanation": "Correct answer: Blinkmoth Infusion"
+      "answer": "Anti-mass spectrometer",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Anti-mass spectrometer"
+    },
+    {
+      "question": "Which one of these Rammstein songs has two official music videos?",
+      "options": [
+        "Du Riechst So Gut",
+        "Du Hast",
+        "Benzin",
+        "Mein Teil"
+      ],
+      "answer": "Du Riechst So Gut",
+      "category": "Entertainment: Music",
+      "explanation": "Correct answer: Du Riechst So Gut"
+    },
+    {
+      "question": "Cryoshell, known for \"Creeping in My Soul\" did the advertising music for what Lego Theme?",
+      "options": [
+        "Hero Factory",
+        "Bionicle",
+        "Star Wars",
+        "Ben 10 Alien Force"
+      ],
+      "answer": "Bionicle",
+      "category": "Entertainment: Music",
+      "explanation": "Correct answer: Bionicle"
     }
   ],
-  "quiz_updated_at": "2026-12-19T04:52:11.639222+00:00",
+  "quiz_updated_at": "2026-12-20T04:52:34.308620+00:00",
   "debrief": "",
   "concept": {
     "title": "",
