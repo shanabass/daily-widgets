@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "What are the smallest blood vessels in the human body?",
+      "question": "This weapon in Counter-Strike: Global Offensive does not exist in real life.",
       "options": [
-        "Capillaries",
-        "Arterioles",
-        "Lymphatics",
-        "Veinules"
+        "MP9",
+        "M4A4",
+        "AWP",
+        "M4A1"
       ],
-      "answer": "Capillaries",
-      "category": "Science & Nature",
-      "explanation": "Correct answer: Capillaries"
-    },
-    {
-      "question": "Which UK country features a dragon on their flag?",
-      "options": [
-        "Scotland",
-        "Wales",
-        "England",
-        "North Ireland"
-      ],
-      "answer": "Wales",
-      "category": "Geography",
-      "explanation": "Correct answer: Wales"
-    },
-    {
-      "question": "What is the name of the machine that fails and essentially dooms mankind in the beginning of the first Half-Life game?",
-      "options": [
-        "Dark fusion resonator",
-        "Dark fusion reactor",
-        "Oscillation generator",
-        "Anti-mass spectrometer"
-      ],
-      "answer": "Anti-mass spectrometer",
+      "answer": "M4A4",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Anti-mass spectrometer"
+      "explanation": "Correct answer: M4A4"
     },
     {
-      "question": "Which one of these Rammstein songs has two official music videos?",
+      "question": "Where does the original Friday The 13th movie take place?",
       "options": [
-        "Du Riechst So Gut",
-        "Du Hast",
-        "Benzin",
-        "Mein Teil"
+        "Camp Forest Green",
+        "Packanack",
+        "Higgins Haven",
+        "Camp Crystal Lake"
       ],
-      "answer": "Du Riechst So Gut",
-      "category": "Entertainment: Music",
-      "explanation": "Correct answer: Du Riechst So Gut"
+      "answer": "Camp Crystal Lake",
+      "category": "Entertainment: Film",
+      "explanation": "Correct answer: Camp Crystal Lake"
     },
     {
-      "question": "Cryoshell, known for \"Creeping in My Soul\" did the advertising music for what Lego Theme?",
+      "question": "How many countries does Mexico border?",
       "options": [
-        "Hero Factory",
-        "Bionicle",
-        "Star Wars",
-        "Ben 10 Alien Force"
+        "2",
+        "4",
+        "3",
+        "1"
       ],
-      "answer": "Bionicle",
-      "category": "Entertainment: Music",
-      "explanation": "Correct answer: Bionicle"
+      "answer": "3",
+      "category": "Geography",
+      "explanation": "Correct answer: 3"
+    },
+    {
+      "question": "The main antagonist of the second part of JoJo's Bizarre Adventure is which of the following?",
+      "options": [
+        "Erina Joestar",
+        "Santana",
+        "Wired Beck",
+        "Kars"
+      ],
+      "answer": "Kars",
+      "category": "Entertainment: Japanese Anime & Manga",
+      "explanation": "Correct answer: Kars"
+    },
+    {
+      "question": "What is the main character of Metal Gear Solid 2?",
+      "options": [
+        "Big Boss",
+        "Solidus Snake",
+        "Raiden",
+        "Venom Snake"
+      ],
+      "answer": "Raiden",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Raiden"
     }
   ],
-  "quiz_updated_at": "2026-12-20T04:52:34.308620+00:00",
+  "quiz_updated_at": "2026-12-22T11:39:54.421671+00:00",
   "debrief": "",
   "concept": {
     "title": "",
