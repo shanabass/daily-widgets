@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "This weapon in Counter-Strike: Global Offensive does not exist in real life.",
+      "question": "The mobile game \"Jetpack Joyride\" was released in what year? ",
       "options": [
-        "MP9",
-        "M4A4",
-        "AWP",
-        "M4A1"
+        "2014",
+        "2012",
+        "2011",
+        "2009"
       ],
-      "answer": "M4A4",
+      "answer": "2011",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: M4A4"
+      "explanation": "Correct answer: 2011"
     },
     {
-      "question": "Where does the original Friday The 13th movie take place?",
+      "question": "When was Minecraft first released to the public?",
       "options": [
-        "Camp Forest Green",
-        "Packanack",
-        "Higgins Haven",
-        "Camp Crystal Lake"
+        "November 18th, 2011",
+        "May 17th, 2009",
+        "September 17th, 2009",
+        "October 7th, 2011"
       ],
-      "answer": "Camp Crystal Lake",
-      "category": "Entertainment: Film",
-      "explanation": "Correct answer: Camp Crystal Lake"
+      "answer": "May 17th, 2009",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: May 17th, 2009"
     },
     {
-      "question": "How many countries does Mexico border?",
+      "question": "How many islands does Kuwait have?",
       "options": [
-        "2",
-        "4",
+        "6",
+        "9",
         "3",
-        "1"
+        "2"
       ],
-      "answer": "3",
+      "answer": "9",
       "category": "Geography",
-      "explanation": "Correct answer: 3"
+      "explanation": "Correct answer: 9"
     },
     {
-      "question": "The main antagonist of the second part of JoJo's Bizarre Adventure is which of the following?",
+      "question": "According to an interview with \"Super Mario Land 2\" game director Hiroji Kiyotake, what is Wario's favorite food?",
       "options": [
-        "Erina Joestar",
-        "Santana",
-        "Wired Beck",
-        "Kars"
+        "Garlic",
+        "Pizza",
+        "Crepes",
+        "Cheese"
       ],
-      "answer": "Kars",
-      "category": "Entertainment: Japanese Anime & Manga",
-      "explanation": "Correct answer: Kars"
-    },
-    {
-      "question": "What is the main character of Metal Gear Solid 2?",
-      "options": [
-        "Big Boss",
-        "Solidus Snake",
-        "Raiden",
-        "Venom Snake"
-      ],
-      "answer": "Raiden",
+      "answer": "Crepes",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Raiden"
+      "explanation": "Correct answer: Crepes"
+    },
+    {
+      "question": "How many seasons did the Sci-Fi television show \"Stargate Universe\" have?",
+      "options": [
+        "5",
+        "10",
+        "3",
+        "2"
+      ],
+      "answer": "2",
+      "category": "Entertainment: Television",
+      "explanation": "Correct answer: 2"
     }
   ],
-  "quiz_updated_at": "2026-12-22T11:39:54.421671+00:00",
+  "quiz_updated_at": "2026-12-23T11:31:09.406695+00:00",
   "debrief": "",
   "concept": {
     "title": "",
