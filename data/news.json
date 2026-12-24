@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "The mobile game \"Jetpack Joyride\" was released in what year? ",
+      "question": "Au on the Periodic Table refers to which element?",
       "options": [
-        "2014",
-        "2012",
-        "2011",
-        "2009"
+        "Gold",
+        "Oxygen",
+        "Nickel",
+        "Silver"
       ],
-      "answer": "2011",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: 2011"
+      "answer": "Gold",
+      "category": "Science & Nature",
+      "explanation": "Correct answer: Gold"
     },
     {
-      "question": "When was Minecraft first released to the public?",
+      "question": "Who voices for Ruby in the animated series RWBY?",
       "options": [
-        "November 18th, 2011",
-        "May 17th, 2009",
-        "September 17th, 2009",
-        "October 7th, 2011"
+        "Tara Strong",
+        "Hayden Panettiere",
+        "Lindsay Jones",
+        "Jessica Nigri"
       ],
-      "answer": "May 17th, 2009",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: May 17th, 2009"
+      "answer": "Lindsay Jones",
+      "category": "Entertainment: Cartoon & Animations",
+      "explanation": "Correct answer: Lindsay Jones"
     },
     {
-      "question": "How many islands does Kuwait have?",
+      "question": "If soccer is called football in England, what is American football called in England?",
       "options": [
-        "6",
-        "9",
-        "3",
-        "2"
+        "Touchdown",
+        "American football",
+        "Handball",
+        "Combball"
       ],
-      "answer": "9",
+      "answer": "American football",
       "category": "Geography",
-      "explanation": "Correct answer: 9"
+      "explanation": "Correct answer: American football"
     },
     {
-      "question": "According to an interview with \"Super Mario Land 2\" game director Hiroji Kiyotake, what is Wario's favorite food?",
+      "question": "In the show \"The Office\" who does Michael Scott eventually end up with?",
       "options": [
-        "Garlic",
-        "Pizza",
-        "Crepes",
-        "Cheese"
+        "Holly Flax",
+        "Pam Beesly",
+        "Jan Levinson",
+        "Angela Martin"
       ],
-      "answer": "Crepes",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: Crepes"
-    },
-    {
-      "question": "How many seasons did the Sci-Fi television show \"Stargate Universe\" have?",
-      "options": [
-        "5",
-        "10",
-        "3",
-        "2"
-      ],
-      "answer": "2",
+      "answer": "Holly Flax",
       "category": "Entertainment: Television",
-      "explanation": "Correct answer: 2"
+      "explanation": "Correct answer: Holly Flax"
+    },
+    {
+      "question": "Which company designed the \"Betamax\" video cassette format?",
+      "options": [
+        "Sony",
+        "Fujitsu",
+        "Panasonic",
+        "LG"
+      ],
+      "answer": "Sony",
+      "category": "Science: Gadgets",
+      "explanation": "Correct answer: Sony"
     }
   ],
-  "quiz_updated_at": "2026-12-23T11:31:09.406695+00:00",
+  "quiz_updated_at": "2026-12-24T11:31:21.526858+00:00",
   "debrief": "",
   "concept": {
     "title": "",
