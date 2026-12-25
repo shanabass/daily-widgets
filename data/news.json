@@ -1,112 +1,112 @@
 {
   "title": "The Morning Brief",
   "status": "rss_ready",
-  "updated_at": "2026-12-24T11:23:31.691054+00:00",
+  "updated_at": "2026-12-25T11:27:38.063004+00:00",
   "headlines": [
     {
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "title": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+      "published_at": "2026-12-25T10:33:58+00:00",
+      "summary": "Les progrès de la recherche contre le cancer ouvrent-ils une nouvelle ère thérapeutique ? Peut-on raisonnablement envisager, à moyen terme, de guérir davantage de cancers, y compris les plus redoutables comme celui du pancréas ? En France, un nouveau traitement révolutionnaire contre le cancer du pancréas fera son entrée sur le marché \"dès janvier\""
+    },
+    {
+      "title": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
+      "published_at": "2026-12-25T10:32:13+00:00",
+      "summary": "Atteinte d’un cancer du pancréas, Valérie Paecht lançait un appel lundi dans le 20h pour avoir accès à un traitement révolutionnaire, et vivre quelques mois supplémentaires. Elle a été entendue. Emmanuel Macron annonce ce soir qu’un accord vient d'être trouvé avec le laboratoire."
+    },
+    {
+      "title": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
+      "published_at": "2026-12-25T10:17:27+00:00",
+      "summary": "Emmanuel Macron a demandé jeudi au président iranien Massoud Pezeshkian de faire \"cesser\" les \"actions hostiles\" contre la France, Paris ayant accusé notamment l'Iran d'être à l'origine de cyberattaques d'ampleur en octobre contre des réfrigérateurs connectés, ce que Téhéran a de nouveau démenti. Analyse d'Anne Corpet, chorniqueuse international Fr"
+    },
+    {
+      "title": "Premier League : l'étrange Noël de Manchester United, entre crise et festivités",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261225-premier-league-%C3%A9trange-no%C3%ABl-manchester-united-entre-crise-et-festivit%C3%A9s-haaland-arsenal-ekitike",
+      "published_at": "2026-12-25T10:14:54+00:00",
+      "summary": "Noël contrasté pour Manchester United. Fidèles à la tradition, les Red Devils ont distribué des cadeaux aux enfants hospitalisés alors que le club, dernier de Premier League, traverse une crise sportive historique."
+    },
+    {
+      "title": "\"La peur\" ne doit pas déterminer notre avenir : célébrations de Noël à Bethléem",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-peur-ne-doit-pas-d%C3%A9terminer-notre-avenir-c%C3%A9l%C3%A9brations-de-no%C3%ABl-%C3%A0-bethl%C3%A9em",
+      "published_at": "2026-12-25T10:10:32+00:00",
+      "summary": "\"Nous ne pouvons pas laisser la peur, l'épuisement et les blessures être les seuls éléments qui déterminent notre avenir\", a assuré le patriarche de Jérusalem dans son homélie. Il a célébré jeudi soir la messe de minuit à Bethléem, en Cisjordanie, là-même où la tradition veut que Jésus soit né. Une messe devant des pèlerins peu nombreux, comme l’ex"
+    },
+    {
+      "title": "RD Congo : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
+      "published_at": "2026-12-25T10:06:10+00:00",
+      "summary": "Les pluies torrentielles qui se sont abattues sur Kinshasa depuis lundi ont fait au moins 115 morts et 12 disparus. Des inondations et effondrements meurtriers, aggravés par l'absence d'entretien des caniveaux, le déficit d'infrastructures et l'urbanisation anarchique de la capitale de la RD Congo."
+    },
+    {
+      "title": "Les Ukrainiens profitent des 48 heures de trêve pour célébrer Noël avec leurs proches",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
+      "published_at": "2026-12-25T10:05:59+00:00",
+      "summary": "En Ukraine, la fragile trêve de Noël tient. Malgré des violations rapportées par les deux camps, le cessez-le-feu décrété entre Moscou et Kiev est globalement respecté… Un répit bienvenu pour les ukrainiens."
+    },
+    {
+      "title": "La trêve fragile entre Kiev et Moscou tient malgré des violations évoquées de part et d'autre",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-tr%C3%AAve-fragile-entre-kiev-et-moscou-tient-malgr%C3%A9-des-violations-%C3%A9voqu%C3%A9es-de-part-et-d-autre",
+      "published_at": "2026-12-25T10:04:46+00:00",
+      "summary": "Elle est fragile, mais la trêve tient en Ukraine. Malgré des violations rapportées par les deux camps, le cessez-le-feu décrété entre Moscou et Kiev est globalement respecté. C'est la première des trois trêves de 48 heures prévues au cours des deux prochaines semaines. Emmanuelle Chaze est la correspondante de France 24 en Ukraine, elle nous confir"
+    },
+    {
+      "title": "Pourquoi met-on une étoile au sommet du sapin de Noël ?",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-pourquoi-%C3%A9toile-sommet-sapin-no%C3%ABl-histoire-culture-prime",
+      "published_at": "2026-12-25T10:01:48+00:00",
+      "summary": "C'est la touche finale quand on décore son sapin de Noël : placer une étoile à son sommet pour illuminer la pièce et lancer les fêtes de fin d'année. Mais d'où vient cette tradition ?"
+    },
+    {
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T11:15:33+00:00",
-      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled."
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T09:57:25+00:00",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
     },
     {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title": "Le Bangladesh sous tension avant le retour samedi de l'ex-Première ministre Hasina, condamnée à mort",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261225-bangladesh-sous-tension-avant-retour-samedi-ex-premi%C3%A8re-ministre-sheikh-hasina-condamn%C3%A9e-mort-contumace",
+      "published_at": "2026-12-25T09:34:46+00:00",
+      "summary": "Les Bangladais craignent un nouveau déchaînement de violence avec l'annonce du \"retour au pays\" samedi de l'ex-Première ministre autoritaire Sheikh Hasina, condamnée à mort par contumace, après deux ans d'exil en Inde."
+    },
+    {
+      "title": "Ebola vaincu au Kenya, accord entre le FMI et Dakar, la Monusco prolongée d'un an : l'hebdo Afrique",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/afrique/20261225-ebola-vaincu-au-kenya-accord-entre-le-fmi-et-dakar-la-monusco-prolong%C3%A9e-d-un-an-l-hebdo-afrique",
+      "published_at": "2026-12-25T09:14:18+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Cuba : la Chine met en garde Washington contre toute intervention militaire",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire",
+      "published_at": "2026-12-25T08:13:08+00:00",
+      "summary": "Face aux menaces de Donald Trump d'une possible intervention militaire sur Cuba, Pékin a dénoncé vendredi la politique de Washington et appelé à mettre fin aux sanctions et au blocus visant La Havane. La Chine a réaffirmé son soutien à la souveraineté cubaine."
+    },
+    {
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T10:53:36+00:00",
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T01:21:15+00:00",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
     },
     {
-      "title": "Au Brésil, Noël avant l'heure : les employés ont désormais droit à deux jours de repos par semaine",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
-      "published_at": "2026-12-24T10:38:14+00:00",
-      "summary": "Depuis le 16 décembre, le Brésil limite la semaine de travail à 42 heures et garantit deux jours de repos, sans baisse de salaire. À Rio de Janeiro, cette réforme historique arrive en pleine fièvre des achats de Noël. Entre espoir d'une vie au-delà du travail et inquiétude des commerçants, les salariés et les patrons apprennent à vivre sans le \"six"
-    },
-    {
-      "title": "Haïti : des habitants bloqués par les combats, l'ONU réclame une aide urgente pour 340 000 personnes",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
-      "published_at": "2026-12-24T10:13:28+00:00",
-      "summary": "L'ONU a alerté, mercredi, sur le besoin d'une \"aide urgente\" pour 340 000 personnes en Haïti, alors que l'offensive des forces de sécurité contre les gangs est toujours en cours à Carrefour. Ces opérations ont poussé au déplacement de la population, mais des habitants sont restées bloquées dans la ville."
-    },
-    {
-      "title": "Un an après la contestation, les Iraniens toujours étranglés par la vie chère",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-un-an-apr%C3%A8s-la-contestation-les-iraniens-toujours-%C3%A9trangl%C3%A9s-par-la-vie-ch%C3%A8re",
-      "published_at": "2026-12-24T10:04:30+00:00",
-      "summary": "Sur un an, les prix à la consommation en Iran ont augmenté en moyenne de 80%, selon les statistiques officielles de décembre, et ils ont plus que doublé, voire triplé, pour certains produits alimentaires."
-    },
-    {
-      "title": "Début de la trêve de 48 heures pour Noël entre la Russie et l'Ukraine",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine",
-      "published_at": "2026-12-24T09:58:16+00:00",
-      "summary": "Une trêve de 48 heures est entrée en vigueur pour Noël mercredi soir entre la Russie et l'Ukraine, les deux pays s'engageant à cesser le feu, tout en promettant de riposter rapidement à toute violation par l'un ou par l'autre de cet acord."
-    },
-    {
-      "title": "Bethléem : la ville sainte de Cisjordanie désertée par les pèlerins",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-bethl%C3%A9em-la-ville-sainte-de-cisjordanie-d%C3%A9sert%C3%A9e-par-les-p%C3%A8lerins",
-      "published_at": "2026-12-24T09:49:49+00:00",
-      "summary": "Un reportage signé Stéphane Amar."
-    },
-    {
-      "title": "El Niño : un état de \"catastrophe climatique\" après inondations et tempête",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-el-ni%C3%B1o-un-%C3%A9tat-de-catastrophe-climatique-apr%C3%A8s-inondations-et-temp%C3%AAte",
-      "published_at": "2026-12-24T09:40:54+00:00",
-      "summary": "L'épisode El Niño 2026-2027 est officiellement le plus intense jamais observé depuis le début des relevés modernes en 1950, comme annoncé par l'Organisation météorologique mondiale (OMM) début décembre."
-    },
-    {
-      "title": "2026, année faste pour le cinéma: 165 millions d'entrées recensées en France",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-2026-ann%C3%A9e-faste-pour-le-cin%C3%A9ma-165-millions-d-entr%C3%A9es-recens%C3%A9es-en-france",
-      "published_at": "2026-12-24T09:33:14+00:00",
-      "summary": "Depuis le 1er janvier, la fréquentation atteint 165,55 millions d’entrées, en hausse de 22,4 % par rapport à la même période de 2025 et de 2,8 % par rapport à celle de 2024."
-    },
-    {
-      "title": "En images : Mexique, États-Unis, Turquie... la Super Lune observée dans le monde",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/sciences/20261224-en-images-mexique-%C3%A9tats-unis-turquie-ph%C3%A9nom%C3%A8ne-super-lune-observ%C3%A9e-monde",
-      "published_at": "2026-12-24T09:25:55+00:00",
-      "summary": "Le phénomène de Super Lune a été observé dans la nuit de mercredi à jeudi. L'astre a atteint son rapprochement maximal avec la Terre, ce qui n'était pas arrivé depuis 2018. Il est apparu plus grand et plus brillant."
-    },
-    {
-      "title": "2027: l'avancée du scrutin pour éviter le 1er mai indigne LFI",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-2027-l-avanc%C3%A9e-du-scrutin-pour-%C3%A9viter-le-1er-mai-indigne-lfi",
-      "published_at": "2026-12-24T09:24:58+00:00",
-      "summary": "Le scrutin est avancé : l'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, a annoncé mercredi l'Elysée. Un changement qui permet d'éviter un second tour au lendemain des défilés très politiques du 1er-Mai mais qui suscite les critiques de Jean-Luc Mélenchon."
-    },
-    {
-      "title": "Trump mène des exercices militaires près de Cuba sur fond de tensions accrues",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-trump-m%C3%A8ne-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions-accrues",
-      "published_at": "2026-12-24T09:21:32+00:00",
-      "summary": "Anne Corpet analyse la situation."
-    },
-    {
-      "title": "Ukraine : début de la trêve de Noël après une journée de frappes russes massives",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-d%C3%A9but-de-la-tr%C3%AAve-de-no%C3%ABl-apr%C3%A8s-une-journ%C3%A9e-de-frappes-russes-massives",
-      "published_at": "2026-12-24T09:11:59+00:00",
-      "summary": "Emmanuelle Chaze, notre correspondante à Kiev, décrypte la situation."
-    },
-    {
-      "title": "Ukraine : entrée en vigueur d'un cessez-le-feu de 48h pour Noël",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-entr%C3%A9e-en-vigueur-d-un-cessez-le-feu-de-48h-pour-no%C3%ABl",
-      "published_at": "2026-12-24T09:05:29+00:00",
-      "summary": "Olivier Weber, écrivain voyageur et grand reporter, est en direct de Kiev."
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T04:50:47+00:00",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T00:22:28+00:00",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
     }
   ],
   "quiz": [
