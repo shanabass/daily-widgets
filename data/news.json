@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "Au on the Periodic Table refers to which element?",
+      "question": "Which of the following is NOT a song in BROCKHAMPTON's SATURATION album series?",
       "options": [
-        "Gold",
-        "Oxygen",
-        "Nickel",
-        "Silver"
+        "LAMB",
+        "HOTTIE",
+        "SWAMP",
+        "BUMP"
       ],
-      "answer": "Gold",
-      "category": "Science & Nature",
-      "explanation": "Correct answer: Gold"
+      "answer": "LAMB",
+      "category": "Entertainment: Music",
+      "explanation": "Correct answer: LAMB"
     },
     {
-      "question": "Who voices for Ruby in the animated series RWBY?",
+      "question": "In Splatoon 2's Hero Mode, which agent does the player take the role of?",
       "options": [
-        "Tara Strong",
-        "Hayden Panettiere",
-        "Lindsay Jones",
-        "Jessica Nigri"
+        "Agent 3",
+        "Agent 1",
+        "Agent 4",
+        "Agent 2"
       ],
-      "answer": "Lindsay Jones",
-      "category": "Entertainment: Cartoon & Animations",
-      "explanation": "Correct answer: Lindsay Jones"
+      "answer": "Agent 4",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Agent 4"
     },
     {
-      "question": "If soccer is called football in England, what is American football called in England?",
+      "question": "In the DC Comics 2016 reboot, Rebirth, which speedster escaped from the Speed Force after he had been erased from existance?",
       "options": [
-        "Touchdown",
-        "American football",
-        "Handball",
-        "Combball"
+        "Johnny Quick",
+        "Eobard Thawne",
+        "Wally West",
+        "Jay Garrick"
       ],
-      "answer": "American football",
-      "category": "Geography",
-      "explanation": "Correct answer: American football"
+      "answer": "Wally West",
+      "category": "Entertainment: Comics",
+      "explanation": "Correct answer: Wally West"
     },
     {
-      "question": "In the show \"The Office\" who does Michael Scott eventually end up with?",
+      "question": " In which country was the Michelin tire company founded in 1889?",
       "options": [
-        "Holly Flax",
-        "Pam Beesly",
-        "Jan Levinson",
-        "Angela Martin"
+        "France",
+        "Italy",
+        "Germany",
+        "United Kingdom"
       ],
-      "answer": "Holly Flax",
-      "category": "Entertainment: Television",
-      "explanation": "Correct answer: Holly Flax"
+      "answer": "France",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: France"
     },
     {
-      "question": "Which company designed the \"Betamax\" video cassette format?",
+      "question": "Which artist is famous for cutting off his ear?",
       "options": [
-        "Sony",
-        "Fujitsu",
-        "Panasonic",
-        "LG"
+        "Salvador Dali",
+        "Rembrandt",
+        "Vincent van Gogh",
+        "Michelangelo"
       ],
-      "answer": "Sony",
-      "category": "Science: Gadgets",
-      "explanation": "Correct answer: Sony"
+      "answer": "Vincent van Gogh",
+      "category": "Art",
+      "explanation": "Correct answer: Vincent van Gogh"
     }
   ],
-  "quiz_updated_at": "2026-12-24T11:31:21.526858+00:00",
+  "quiz_updated_at": "2026-12-25T11:34:10.372345+00:00",
   "debrief": "",
   "concept": {
     "title": "",
