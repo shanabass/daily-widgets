@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "In Minecraft, what types of sound files are required for custom SFX to work in resource packs?",
+      "question": "Edson Arantes do Nascimento is the full name of which legendary football player?",
       "options": [
-        ".wav",
-        ".class",
-        ".mp3",
-        ".ogg"
+        "Romário",
+        "Ronaldinho",
+        "Pelé",
+        "Zico"
       ],
-      "answer": ".ogg",
+      "answer": "Pelé",
+      "category": "Sports",
+      "explanation": "Correct answer: Pelé"
+    },
+    {
+      "question": "What Nationality is D.Va from Overwatch?",
+      "options": [
+        "Korean",
+        "Vietnamese ",
+        "Japanese",
+        "Chinese"
+      ],
+      "answer": "Korean",
       "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: .ogg"
+      "explanation": "Correct answer: Korean"
     },
     {
-      "question": "Which of these characters wasn't a villian in Club Penguin?",
+      "question": "What is the most challenging monster in the Dungeons & Dragons 5th Edition Monster Manual?",
       "options": [
-        "Ultimate Proto-Bot 10000",
-        "The Director",
-        "Herbert P. Bear",
-        "Tusk"
+        "Beholder",
+        "Displacer Beast",
+        "Lich",
+        "Tarrasque"
       ],
-      "answer": "The Director",
-      "category": "Entertainment: Video Games",
-      "explanation": "Correct answer: The Director"
+      "answer": "Tarrasque",
+      "category": "Entertainment: Board Games",
+      "explanation": "Correct answer: Tarrasque"
     },
     {
-      "question": "Mobile hardware and software company \"Blackberry Limited\" was founded in which country?",
+      "question": "In which Indian city can the Taj Mahal be found?",
       "options": [
-        "Canada",
-        "United Kingdom",
-        "United States of America",
-        "Norway"
+        "Agra",
+        "Thane",
+        "Faridabad",
+        "Mumbai"
       ],
-      "answer": "Canada",
-      "category": "Science: Gadgets",
-      "explanation": "Correct answer: Canada"
+      "answer": "Agra",
+      "category": "Geography",
+      "explanation": "Correct answer: Agra"
     },
     {
-      "question": "When was the Tamagotchi digital pet released?",
+      "question": "How many protons are in an oxygen atom?",
       "options": [
-        "1990",
-        "1992",
-        "1996",
-        "1989"
+        "Four",
+        "Two",
+        "Eight",
+        "Six"
       ],
-      "answer": "1996",
-      "category": "Science: Gadgets",
-      "explanation": "Correct answer: 1996"
-    },
-    {
-      "question": "Bohdan Khmelnytsky was which of the following?",
-      "options": [
-        "Leader of the Ukrainian Cossacks",
-        "General Secretary of the Communist Party of the USSR",
-        "Prince of Wallachia",
-        "Grand Prince of Novgorod"
-      ],
-      "answer": "Leader of the Ukrainian Cossacks",
-      "category": "History",
-      "explanation": "Correct answer: Leader of the Ukrainian Cossacks"
+      "answer": "Eight",
+      "category": "Science & Nature",
+      "explanation": "Correct answer: Eight"
     }
   ],
-  "quiz_updated_at": "2026-12-26T11:00:01.009583+00:00",
+  "quiz_updated_at": "2026-12-27T11:11:31.520010+00:00",
   "debrief": "",
   "concept": {
     "title": "",
