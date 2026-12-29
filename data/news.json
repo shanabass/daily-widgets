@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "CMOS is tech used for constructing integrated circuits. What does CMOS stand for?",
+      "question": "What was the first living creature in space?",
       "options": [
-        "Complementary magnetic-ohms-semiconductor",
-        "Computer-made oscillating static",
-        "Complementary metal–oxide–semiconductor",
-        "Computer-made operating system"
+        "Dog",
+        "Monkey",
+        "Mouse",
+        "Fruit Flies "
       ],
-      "answer": "Complementary metal–oxide–semiconductor",
-      "category": "Science: Computers",
-      "explanation": "Correct answer: Complementary metal–oxide–semiconductor"
+      "answer": "Fruit Flies ",
+      "category": "Science & Nature",
+      "explanation": "Correct answer: Fruit Flies "
     },
     {
-      "question": "Which of the following is NOT a computer science algorithm?",
+      "question": "Which product did Nokia, the telecommunications company, originally sell?",
       "options": [
-        "Float Sort",
-        "Bubble Sort",
-        "Merge Sort",
-        "Quick Sort"
+        "Phones",
+        "Computers",
+        "Processors",
+        "Paper"
       ],
-      "answer": "Float Sort",
-      "category": "Science: Computers",
-      "explanation": "Correct answer: Float Sort"
-    },
-    {
-      "question": "Which year was the first official Youtube Rewind released?",
-      "options": [
-        "2012",
-        "2013",
-        "2011",
-        "2010"
-      ],
-      "answer": "2010",
-      "category": "Entertainment: Film",
-      "explanation": "Correct answer: 2010"
-    },
-    {
-      "question": "Which novel by John Grisham was conceived on a road trip to Florida while thinking about stolen books with his wife?",
-      "options": [
-        "Camino Island",
-        "Gray Mountain",
-        "Rogue Lawyer",
-        "The Litigators"
-      ],
-      "answer": "Camino Island",
-      "category": "Entertainment: Books",
-      "explanation": "Correct answer: Camino Island"
-    },
-    {
-      "question": "Which of the following Ivy League universities has its official motto in Hebrew as well as in Latin?",
-      "options": [
-        "Harvard University",
-        "Princeton University",
-        "Columbia University",
-        "Yale University"
-      ],
-      "answer": "Yale University",
+      "answer": "Paper",
       "category": "General Knowledge",
-      "explanation": "Correct answer: Yale University"
+      "explanation": "Correct answer: Paper"
+    },
+    {
+      "question": "What is the Capital of the United States?",
+      "options": [
+        "Washington, D.C.",
+        "Los Angelas, CA",
+        "Houston, TX",
+        "New York City, NY"
+      ],
+      "answer": "Washington, D.C.",
+      "category": "Geography",
+      "explanation": "Correct answer: Washington, D.C."
+    },
+    {
+      "question": "What is the stage name of New Zealand singer Phillipa \"Pip\" Brown?",
+      "options": [
+        "Kesha",
+        "Ladyhawke",
+        "Lorde",
+        "Anika Moa"
+      ],
+      "answer": "Ladyhawke",
+      "category": "Entertainment: Music",
+      "explanation": "Correct answer: Ladyhawke"
+    },
+    {
+      "question": "This play is generally considered to be the most adaptable of Shakespeare’s works, and follows two “star-crossed lovers”.",
+      "options": [
+        "Hamlet",
+        "The Tempest",
+        "King Lear",
+        "Romeo and Juliet"
+      ],
+      "answer": "Romeo and Juliet",
+      "category": "Entertainment: Books",
+      "explanation": "Correct answer: Romeo and Juliet"
     }
   ],
-  "quiz_updated_at": "2026-12-28T13:12:11.955766+00:00",
+  "quiz_updated_at": "2026-12-29T12:36:54.131763+00:00",
   "debrief": "",
   "concept": {
     "title": "",
