@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "What was the first living creature in space?",
+      "question": "Which Irish village in County Mayo built a tourism industry on the back of an alleged appearance by the Virgin Mary in 1879?",
       "options": [
-        "Dog",
-        "Monkey",
-        "Mouse",
-        "Fruit Flies "
+        "Swinford",
+        "Ballycastle",
+        "Turlough",
+        "Knock"
       ],
-      "answer": "Fruit Flies ",
-      "category": "Science & Nature",
-      "explanation": "Correct answer: Fruit Flies "
+      "answer": "Knock",
+      "category": "History",
+      "explanation": "Correct answer: Knock"
     },
     {
-      "question": "Which product did Nokia, the telecommunications company, originally sell?",
+      "question": "What is the scientific name of the Common Chimpanzee?",
       "options": [
-        "Phones",
-        "Computers",
-        "Processors",
-        "Paper"
+        "Pan paniscus",
+        "Pan troglodytes",
+        "Panthera leo",
+        "Gorilla gorilla"
       ],
-      "answer": "Paper",
+      "answer": "Pan troglodytes",
+      "category": "Animals",
+      "explanation": "Correct answer: Pan troglodytes"
+    },
+    {
+      "question": "Which country does the YouTuber \"SinowBeats\" originate from?",
+      "options": [
+        "Sweden",
+        "Germany",
+        "Scotland",
+        "England"
+      ],
+      "answer": "Scotland",
+      "category": "Entertainment: Television",
+      "explanation": "Correct answer: Scotland"
+    },
+    {
+      "question": "In what year was McDonald's founded?",
+      "options": [
+        "1947",
+        "1955",
+        "1964",
+        "1951"
+      ],
+      "answer": "1955",
       "category": "General Knowledge",
-      "explanation": "Correct answer: Paper"
+      "explanation": "Correct answer: 1955"
     },
     {
-      "question": "What is the Capital of the United States?",
+      "question": "Which of the following guitarists recorded an album as a member of the Red Hot Chili Peppers?",
       "options": [
-        "Washington, D.C.",
-        "Los Angelas, CA",
-        "Houston, TX",
-        "New York City, NY"
+        "Dave Navarro",
+        "Ed O'Brien",
+        "Billy Corgan",
+        "Tom Morello "
       ],
-      "answer": "Washington, D.C.",
-      "category": "Geography",
-      "explanation": "Correct answer: Washington, D.C."
-    },
-    {
-      "question": "What is the stage name of New Zealand singer Phillipa \"Pip\" Brown?",
-      "options": [
-        "Kesha",
-        "Ladyhawke",
-        "Lorde",
-        "Anika Moa"
-      ],
-      "answer": "Ladyhawke",
+      "answer": "Dave Navarro",
       "category": "Entertainment: Music",
-      "explanation": "Correct answer: Ladyhawke"
-    },
-    {
-      "question": "This play is generally considered to be the most adaptable of Shakespeare’s works, and follows two “star-crossed lovers”.",
-      "options": [
-        "Hamlet",
-        "The Tempest",
-        "King Lear",
-        "Romeo and Juliet"
-      ],
-      "answer": "Romeo and Juliet",
-      "category": "Entertainment: Books",
-      "explanation": "Correct answer: Romeo and Juliet"
+      "explanation": "Correct answer: Dave Navarro"
     }
   ],
-  "quiz_updated_at": "2026-12-29T12:36:54.131763+00:00",
+  "quiz_updated_at": "2026-12-30T11:55:20.921682+00:00",
   "debrief": "",
   "concept": {
     "title": "",
