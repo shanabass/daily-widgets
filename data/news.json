@@ -1,112 +1,112 @@
 {
   "title": "The Morning Brief",
   "status": "rss_ready",
-  "updated_at": "2026-12-30T11:47:07.614840+00:00",
+  "updated_at": "2026-12-31T12:10:44.133113+00:00",
   "headlines": [
     {
-      "title": "Resident investigated after eight killed in German building collapse",
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T12:06:55+00:00",
+      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo."
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T11:30:30+00:00",
-      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident."
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T11:25:36+00:00",
+      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
     },
     {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T11:29:11+00:00",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T11:19:18+00:00",
+      "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley."
     },
     {
-      "title": "Frappes sur Cuba : les alliés de Donald Trump font front commun",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-alli%C3%A9s-de-donald-trump-font-front-commun",
-      "published_at": "2026-12-30T11:08:05+00:00",
-      "summary": "Le président américain ⁠Donald Trump a défendu mardi soir sa décision d'attaquer Cuba, décriée par des dirigeants à travers le monde, promettant lors d'un sommet en Floride auquel participaient des alliés d'Amérique latine d'éradiquer le communisme dans la région et de \"libérer\" l'île caraïbéenne."
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T10:47:35+00:00",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T11:08:35+00:00",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
     },
     {
-      "title": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
-      "published_at": "2026-12-30T10:33:04+00:00",
-      "summary": "La Turquie a confirmé, mercredi, avoir renoncé à son système de défense antimissile russe S-400, dont l'achat en 2017 avait provoqué la colère de Washington. En représailles, les États-Unis avaient exclu Ankara du programme d'avions de combat F-35 et lui avaient imposé des sanctions."
-    },
-    {
-      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T10:28:38+00:00",
-      "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash."
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T10:52:37+00:00",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
     },
     {
-      "title": "Guerre en Ukraine : Kiev attaquée quelques heures avant la trêve de nouvel an",
+      "title": "En Bulgarie, la bataille pour les archives de la police secrète communiste",
       "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an",
-      "published_at": "2026-12-30T10:26:40+00:00",
-      "summary": "Des frappes russes sur Kiev et sa région ont fait un mort et deux blessés mercredi matin, quelques heures après une mise en garde du président ukrainien, Volodymyr Zelensky, contre une attaque massive de la Russie avant la trêve de nouvel an."
+      "url": "https://www.france24.com/fr/%C3%A9missions/billet-retour/20261231-en-bulgarie-la-bataille-pour-les-archives-de-la-police-secr%C3%A8te-communiste-comdos-radev",
+      "published_at": "2026-12-31T10:50:57+00:00",
+      "summary": "En Bulgarie, quelques mois à peine après son élection en avril dernier, le gouvernement a déposé un projet de loi visant à fermer la Comdos, la Commission chargée de conserver les archives et de révéler les liens de citoyens bulgares avec l'ancienne police secrète communiste. Selon les autorités, cette commission n’est plus utile. Mais à Sofia, les"
     },
     {
-      "title": "Cuba : à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
+      "title": "Drame de Crans-Montana : des survivants toujours hantés par cette nuit",
       "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-%C3%A0-l-onu-les-%C3%A9tats-unis-exhort%C3%A9s-%C3%A0-s-abstenir-de-toute-nouvelle-attaque",
-      "published_at": "2026-12-30T10:25:46+00:00",
-      "summary": "La communauté internationale a exhorté les États-Unis à s'abstenir de toute nouvelle attaque contre Cuba, mardi à l'ONU, quand Washington, isolé, a insisté sur la \"menace militaire\" que représente à ses yeux l'île communiste."
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-drame-de-crans-montana-des-survivants-toujours-hant%C3%A9s-par-cette-nuit",
+      "published_at": "2026-12-31T10:26:07+00:00",
+      "summary": "Un an après l'incendie d'un ⁠bar qui a ​coûté la vie à 41 personnes dans la station de ski suisse de Crans-Montana, de nombreux survivants et blessés peinent à se remettre de cet incident, ​certains ayant encore des années de convalescence devant eux. Reportage France 2."
     },
     {
-      "title": "Adoption rights campaigner Philomena Lee dies",
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T09:54:11+00:00",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T10:26:02+00:00",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
     },
     {
-      "title": "À Miami, une diaspora cubaine tiraillée après les frappes américaines sur La Havane",
+      "title": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts",
       "source": "France 24",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-%C3%A0-miami-une-diaspora-cubaine-tiraill%C3%A9e-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-la-havane",
-      "published_at": "2026-12-30T09:53:08+00:00",
-      "summary": "Les frappes américaines contre un chantier naval de La Havane, lundi, ont marqué la première intervention militaire directe des États-Unis à Cuba depuis le débarquement raté de la baie des Cochons en 1961. À Miami, la diaspora espère un changement de régime dans l'île, mais s'inquiéte pour ses proches et se divise sur l'approche pour y parvenir."
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-turquie-un-autocar-de-tourisme-chute-dans-un-ravin-23-morts",
+      "published_at": "2026-12-31T10:13:03+00:00",
+      "summary": "Un autocar transportant des touristes de l'est de la Turquie vers la Géorgie a dérapé sur une route verglacée et quitté la chaussée, faisant 23 morts et 25 blessés, ont annoncé les autorités."
     },
     {
-      "title": "\"Ils m'ont aspergée d'essence\" : en RD Congo, les agressions de soignants d'Ebola en hausse",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/afrique/20261230-aspergee-essence-rdc-agressions-soignants-ebola-hausse",
-      "published_at": "2026-12-30T09:10:48+00:00",
-      "summary": "La République démocratique du Congo n'arrive toujours pas à maîtriser l'épidémie d'Ebola. Le manque de confiance envers les autorités sanitaires constitue un des principaux obstacles. Pendant les fêtes, des soignants ont été agressés au Nord-Kivu, où le conflit entre différents groupes armés rend déjà la situation critique."
-    },
-    {
-      "title": "Des secrets de l'IA de Google dérobés, l'ampleur du vol inconnue",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261230-des-secrets-de-l-ia-de-google-d%C3%A9rob%C3%A9s-l-ampleur-du-vol-inconnue",
-      "published_at": "2026-12-30T08:31:18+00:00",
-      "summary": "Un pirate informatique a dérobé des secrets de fabrication de modèles d'intelligence artificielle de Google, dont Gemini, a révélé, mardi, le géant américain. Pour mener son attaque, il a exploité \"une vulnérabilité impliquant un identifiant d'employé\" pour s'introduire dans un espace en ligne isolé, réservé aux tests."
-    },
-    {
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T08:25:19+00:00",
-      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T10:11:44+00:00",
+      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
     },
     {
-      "title": "Café, soja, cacao... l'UE durcit les règles contre les produits issus de terres déboisées",
+      "title": "Guerre en Ukraine : début de la trêve sous médiation américaine",
       "source": "France 24",
-      "url": "https://www.france24.com/fr/europe/20261230-caf%C3%A9-soja-cacao-l-ue-durcit-les-r%C3%A8gles-contre-les-produits-issus-de-terres-d%C3%A9bois%C3%A9es",
-      "published_at": "2026-12-30T07:52:30+00:00",
-      "summary": "Le règlement européen contre la déforestation doit entrer partiellement en vigueur mercredi. Salué comme une avancée majeure par les défenseurs de l'environnement, ce texte interdit la commercialisation de produits comme le cacao, le café, le soja ou l'huile de palme issus de terres déboisées. Il suscite toutefois des inquiétudes chez les producteu"
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-guerre-en-ukraine-d%C3%A9but-de-la-tr%C3%AAve-sous-m%C3%A9diation-am%C3%A9ricaine",
+      "published_at": "2026-12-31T10:00:55+00:00",
+      "summary": "Une trêve de 48 heures négociée sous médiation américaine a débuté à 21h01 GMT entre l'Ukraine et la Russie pour le Nouvel an, après une journée d'échanges de frappes meurtrières."
     },
     {
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T07:34:28+00:00",
-      "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\"."
+      "title": "Trump, canicule, Coupe du monde et guerre en Iran : retour sur les temps forts de 2026",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-trump-canicule-coupe-du-monde-guerre-iran-retour-sur-les-temps-forts-de-2026-retro",
+      "published_at": "2026-12-31T09:36:40+00:00",
+      "summary": "De la capture de Nicolas Maduro au blocus du détroit d'Ormuz, en passant par le sacre mondial de l'Espagne et la canicule historique en Europe, retour sur 12 événements majeurs qui ont marqué l'année 2026."
+    },
+    {
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T09:21:59+00:00",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
+    },
+    {
+      "title": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
+      "published_at": "2026-12-31T09:00:21+00:00",
+      "summary": "Le site de traitement des demandes de permis de conduire a été suspendu mercredi soir préventivement à la suite d'une suspicion de cyberattaque, a annoncé jeudi Laurent Nuñez."
+    },
+    {
+      "title": "Retrait des Casques bleus du Sud-Liban : quelle solution après la Finul ?",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261231-retrait-des-casques-bleus-du-sud-liban-quelle-solution-apr%C3%A8s-la-finul",
+      "published_at": "2026-12-31T08:59:27+00:00",
+      "summary": "La Finul, ce sont les yeux et les oreilles des Nations unies au sud du Liban. Mais les autorités libanaises redoutent le départ de cette mission de maintien de la paix de l’ONU après 48 ans de présence. Cela signifie qu’il n’y aurait plus d’acteur extérieur, témoins aux premières loges de la guerre entre Israël et le Hezbollah et maintenant de l’oc"
     }
   ],
   "quiz": [
