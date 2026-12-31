@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "Which Irish village in County Mayo built a tourism industry on the back of an alleged appearance by the Virgin Mary in 1879?",
+      "question": "In World of Warcraft the default UI color that signifies Druid is what?",
       "options": [
-        "Swinford",
-        "Ballycastle",
-        "Turlough",
-        "Knock"
+        "Orange",
+        "Brown",
+        "Blue",
+        "Green"
       ],
-      "answer": "Knock",
-      "category": "History",
-      "explanation": "Correct answer: Knock"
+      "answer": "Orange",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Orange"
     },
     {
-      "question": "What is the scientific name of the Common Chimpanzee?",
+      "question": "Which of the following anime of the mecha genre began airing in 1982?",
       "options": [
-        "Pan paniscus",
-        "Pan troglodytes",
-        "Panthera leo",
-        "Gorilla gorilla"
+        "Armored Trooper VOTOMS",
+        "The Super Dimension Fortress Macross",
+        "Mobile Suit Gundam",
+        "Neon Genesis Evangelion"
       ],
-      "answer": "Pan troglodytes",
-      "category": "Animals",
-      "explanation": "Correct answer: Pan troglodytes"
+      "answer": "The Super Dimension Fortress Macross",
+      "category": "Entertainment: Japanese Anime & Manga",
+      "explanation": "Correct answer: The Super Dimension Fortress Macross"
     },
     {
-      "question": "Which country does the YouTuber \"SinowBeats\" originate from?",
+      "question": "What year did World War II end?",
       "options": [
-        "Sweden",
-        "Germany",
-        "Scotland",
-        "England"
-      ],
-      "answer": "Scotland",
-      "category": "Entertainment: Television",
-      "explanation": "Correct answer: Scotland"
-    },
-    {
-      "question": "In what year was McDonald's founded?",
-      "options": [
+        "1945",
+        "1950",
         "1947",
-        "1955",
-        "1964",
-        "1951"
+        "1943"
       ],
-      "answer": "1955",
-      "category": "General Knowledge",
-      "explanation": "Correct answer: 1955"
+      "answer": "1945",
+      "category": "History",
+      "explanation": "Correct answer: 1945"
     },
     {
-      "question": "Which of the following guitarists recorded an album as a member of the Red Hot Chili Peppers?",
+      "question": "To which language family does Kazakh belong?",
       "options": [
-        "Dave Navarro",
-        "Ed O'Brien",
-        "Billy Corgan",
-        "Tom Morello "
+        "Uralic",
+        "Mongolic",
+        "Indo-European",
+        "Turkic"
       ],
-      "answer": "Dave Navarro",
-      "category": "Entertainment: Music",
-      "explanation": "Correct answer: Dave Navarro"
+      "answer": "Turkic",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: Turkic"
+    },
+    {
+      "question": "Which country did Kabaddi, a contact sport involving tackling, originate from?",
+      "options": [
+        "Australia",
+        "Turkey",
+        "India",
+        "Cambodia"
+      ],
+      "answer": "India",
+      "category": "Sports",
+      "explanation": "Correct answer: India"
     }
   ],
-  "quiz_updated_at": "2026-12-30T11:55:20.921682+00:00",
+  "quiz_updated_at": "2026-12-31T12:22:33.362768+00:00",
   "debrief": "",
   "concept": {
     "title": "",
