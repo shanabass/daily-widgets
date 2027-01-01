@@ -1,112 +1,112 @@
 {
   "title": "The Morning Brief",
   "status": "rss_ready",
-  "updated_at": "2026-12-31T12:10:44.133113+00:00",
+  "updated_at": "2027-01-01T12:40:18.922880+00:00",
   "headlines": [
     {
-      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T11:53:42+00:00",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir."
+    },
+    {
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T11:47:07+00:00",
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
+    },
+    {
+      "title": "Liban : le Hezbollah bloque à nouveau des routes à Beyrouth",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-liban-le-hezbollah-bloque-%C3%A0-nouveau-des-routes-%C3%A0-beyrouth",
+      "published_at": "2027-01-01T11:42:09+00:00",
+      "summary": "Le Hezbollah, mobilisé depuis un mois contre le gouvernement libanais, était encore présent dans les rues de Beyrouth jeudi, bloquant notamment l'accès à la Banque centrale et plusieurs grands axes routiers."
+    },
+    {
+      "title": "Macron clame sa \"fidélité à la France\" dans ses derniers voeux de président",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-clame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france-dans-ses-derniers-voeux-de-pr%C3%A9sident",
+      "published_at": "2027-01-01T11:38:49+00:00",
+      "summary": "Emmanuel Macron a clamé jeudi sa \"fidélité à la France\" et aux Français, dans ses derniers voeux pour la nouvelle année avant de quitter l'Elysée en mai, estimant que \"l'histoire jugera\" le bilan de ses dix années de président, aujourd'hui largement décrié."
+    },
+    {
+      "title": "La tempête Éric balaye la France, les transports fortement affectés",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-la-temp%C3%AAte-%C3%A9ric-balaye-la-france-les-transports-fortement-affect%C3%A9s",
+      "published_at": "2027-01-01T11:34:38+00:00",
+      "summary": "La tempête Éric a commencé à balayer la France vendredi matin accompagnée de vents violents avec des rafales atteignant jusqu'à 130 km/h sur les côtes Ouest, de fortes précipitations et de neige, 68 départements étant placés en vigilance orange par Météo-France."
+    },
+    {
+      "title": "Cachemire indien : au moins 60 personnes auraient péri dans une avalanche",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-cachemire-indien-au-moins-60-personnes-auraient-p%C3%A9ri-dans-une-avalanche",
+      "published_at": "2027-01-01T11:30:34+00:00",
+      "summary": "Les secouristes indiens s'activaient vendredi à rechercher des survivants dans un village au Cachemire indien, cinq jours après l'avalanche."
+    },
+    {
+      "title": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique",
+      "published_at": "2027-01-01T11:18:55+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Rétrospective 2026 : les meilleurs moments de sport de l'année",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/%C3%A9missions/sports/20270101-r%C3%A9trospective-2026-les-meilleurs-moments-de-sport-de-l-ann%C3%A9e",
+      "published_at": "2027-01-01T11:08:59+00:00",
+      "summary": "Des exploits, des records et des larmes : retour en images sur les temps forts qui ont fait vibrer le sport en 2026."
+    },
+    {
+      "title": "Pluies, inondations et glissements de terrain : chaos en Californie",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-pluies-inondations-et-glissements-de-terrain-chaos-en-californie",
+      "published_at": "2027-01-01T11:04:25+00:00",
+      "summary": "Des tempêtes alimentées par El Niño ont déjà déversé jeudi plus d'un mois de précipitations dans certaines régions de Californie, avant une nouvelle dégradation attendue dans la nuit du Nouvel An."
+    },
+    {
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T11:03:29+00:00",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+    },
+    {
+      "title": "Le monde accueille 2027, découvrez les festivités en images !",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-le-monde-accueille-2027-d%C3%A9couvrez-les-festivit%C3%A9s-en-images",
+      "published_at": "2027-01-01T10:58:28+00:00",
+      "summary": "Le monde accueille 2027, découvrez les célébrations tout autour du monde."
+    },
+    {
+      "title": "Cyberattaques en série en France : que deviennent nos données volées ?",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-cyberattaques-en-s%C3%A9rie-en-france-que-deviennent-nos-donn%C3%A9es-vol%C3%A9es",
+      "published_at": "2027-01-01T10:46:41+00:00",
+      "summary": "Face à l'ampleur de la vague de cyberattaques subies par les services publics, les autorités ont suspendu par précaution plusieurs services en ligne, comme celui des impôts, le gouvernement prévoyant la tenue d'une réunion de crise lundi."
+    },
+    {
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T12:06:55+00:00",
-      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo."
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T10:43:50+00:00",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment."
     },
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "title": "Macron concède n'avoir pas \"tout réussi\" mais proclame sa \"fidélité\" à la France",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-conc%C3%A8de-n-avoir-pas-tout-r%C3%A9ussi-mais-proclame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france",
+      "published_at": "2027-01-01T10:43:29+00:00",
+      "summary": "L'analyse de notre chroniqueur international David Delos."
+    },
+    {
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T11:25:36+00:00",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
-    },
-    {
-      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T11:19:18+00:00",
-      "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley."
-    },
-    {
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T11:08:35+00:00",
-      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
-    },
-    {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T10:52:37+00:00",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
-    },
-    {
-      "title": "En Bulgarie, la bataille pour les archives de la police secrète communiste",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/%C3%A9missions/billet-retour/20261231-en-bulgarie-la-bataille-pour-les-archives-de-la-police-secr%C3%A8te-communiste-comdos-radev",
-      "published_at": "2026-12-31T10:50:57+00:00",
-      "summary": "En Bulgarie, quelques mois à peine après son élection en avril dernier, le gouvernement a déposé un projet de loi visant à fermer la Comdos, la Commission chargée de conserver les archives et de révéler les liens de citoyens bulgares avec l'ancienne police secrète communiste. Selon les autorités, cette commission n’est plus utile. Mais à Sofia, les"
-    },
-    {
-      "title": "Drame de Crans-Montana : des survivants toujours hantés par cette nuit",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-drame-de-crans-montana-des-survivants-toujours-hant%C3%A9s-par-cette-nuit",
-      "published_at": "2026-12-31T10:26:07+00:00",
-      "summary": "Un an après l'incendie d'un ⁠bar qui a ​coûté la vie à 41 personnes dans la station de ski suisse de Crans-Montana, de nombreux survivants et blessés peinent à se remettre de cet incident, ​certains ayant encore des années de convalescence devant eux. Reportage France 2."
-    },
-    {
-      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T10:26:02+00:00",
-      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
-    },
-    {
-      "title": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-turquie-un-autocar-de-tourisme-chute-dans-un-ravin-23-morts",
-      "published_at": "2026-12-31T10:13:03+00:00",
-      "summary": "Un autocar transportant des touristes de l'est de la Turquie vers la Géorgie a dérapé sur une route verglacée et quitté la chaussée, faisant 23 morts et 25 blessés, ont annoncé les autorités."
-    },
-    {
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T10:11:44+00:00",
-      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
-    },
-    {
-      "title": "Guerre en Ukraine : début de la trêve sous médiation américaine",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-guerre-en-ukraine-d%C3%A9but-de-la-tr%C3%AAve-sous-m%C3%A9diation-am%C3%A9ricaine",
-      "published_at": "2026-12-31T10:00:55+00:00",
-      "summary": "Une trêve de 48 heures négociée sous médiation américaine a débuté à 21h01 GMT entre l'Ukraine et la Russie pour le Nouvel an, après une journée d'échanges de frappes meurtrières."
-    },
-    {
-      "title": "Trump, canicule, Coupe du monde et guerre en Iran : retour sur les temps forts de 2026",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-trump-canicule-coupe-du-monde-guerre-iran-retour-sur-les-temps-forts-de-2026-retro",
-      "published_at": "2026-12-31T09:36:40+00:00",
-      "summary": "De la capture de Nicolas Maduro au blocus du détroit d'Ormuz, en passant par le sacre mondial de l'Espagne et la canicule historique en Europe, retour sur 12 événements majeurs qui ont marqué l'année 2026."
-    },
-    {
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T09:21:59+00:00",
-      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
-    },
-    {
-      "title": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
-      "published_at": "2026-12-31T09:00:21+00:00",
-      "summary": "Le site de traitement des demandes de permis de conduire a été suspendu mercredi soir préventivement à la suite d'une suspicion de cyberattaque, a annoncé jeudi Laurent Nuñez."
-    },
-    {
-      "title": "Retrait des Casques bleus du Sud-Liban : quelle solution après la Finul ?",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261231-retrait-des-casques-bleus-du-sud-liban-quelle-solution-apr%C3%A8s-la-finul",
-      "published_at": "2026-12-31T08:59:27+00:00",
-      "summary": "La Finul, ce sont les yeux et les oreilles des Nations unies au sud du Liban. Mais les autorités libanaises redoutent le départ de cette mission de maintien de la paix de l’ONU après 48 ans de présence. Cela signifie qu’il n’y aurait plus d’acteur extérieur, témoins aux premières loges de la guerre entre Israël et le Hezbollah et maintenant de l’oc"
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T10:41:37+00:00",
+      "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
     }
   ],
   "quiz": [
