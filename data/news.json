@@ -111,67 +111,67 @@
   ],
   "quiz": [
     {
-      "question": "How many legs do butterflies have?",
+      "question": "What is the name of the popular animatronic singing fish prop, singing such hits such as \"Don't Worry, Be Happy\"?",
       "options": [
-        "0",
-        "2",
-        "6",
-        "4"
+        "Big Mouth Billy Bass",
+        "Singing Fish",
+        "Sardeen",
+        "Big Billy Bass"
       ],
-      "answer": "6",
-      "category": "Animals",
-      "explanation": "Correct answer: 6"
+      "answer": "Big Mouth Billy Bass",
+      "category": "General Knowledge",
+      "explanation": "Correct answer: Big Mouth Billy Bass"
     },
     {
-      "question": "What scientific family does the Aardwolf belong to?",
+      "question": "In Night In The Woods, where does Gregg work?",
       "options": [
-        "Eupleridae",
-        "Hyaenidae",
-        "Felidae",
-        "Canidae"
+        "Food Donkey",
+        "Snack Falcon",
+        "Video Outpost \"Too\"",
+        "Ol' Pickaxe"
       ],
-      "answer": "Hyaenidae",
-      "category": "Animals",
-      "explanation": "Correct answer: Hyaenidae"
+      "answer": "Snack Falcon",
+      "category": "Entertainment: Video Games",
+      "explanation": "Correct answer: Snack Falcon"
     },
     {
-      "question": "What is the bloodiest event in United States history, in terms of casualties?",
+      "question": "What UK Train does NOT go over 125MPH?",
       "options": [
-        "Pearl Harbor",
-        "D-Day",
-        "Battle of Antietam",
-        "September 11th"
+        "Class 43",
+        "Pendolino",
+        "Javelin",
+        "Sprinter"
       ],
-      "answer": "Battle of Antietam",
-      "category": "History",
-      "explanation": "Correct answer: Battle of Antietam"
+      "answer": "Sprinter",
+      "category": "Vehicles",
+      "explanation": "Correct answer: Sprinter"
     },
     {
-      "question": "What rock group is named after a gym teacher who taught at the original band members' high school?",
+      "question": "Neptune's greek name was...",
       "options": [
-        "The Byrds",
-        "Pink Floyd",
-        "Lynyrd Skynyrd",
-        "Jefferson Airplane"
+        "Zeus",
+        "Poseidon",
+        "Apollo",
+        "Ares"
       ],
-      "answer": "Lynyrd Skynyrd",
-      "category": "Entertainment: Music",
-      "explanation": "Correct answer: Lynyrd Skynyrd"
+      "answer": "Poseidon",
+      "category": "Mythology",
+      "explanation": "Correct answer: Poseidon"
     },
     {
-      "question": "In Jeff Wayne's Musical Version of War of the Worlds, the chances of anything coming from Mars are...",
+      "question": "What is the name of the infamous pachinko machine from \"Kaiji\"?",
       "options": [
-        "A trillion to one",
-        "A hundred to one",
-        "A billion to one",
-        "A million to one"
+        "The Undefeated",
+        "The Dragon",
+        "The Devil",
+        "The Bog"
       ],
-      "answer": "A million to one",
-      "category": "Entertainment: Musicals & Theatres",
-      "explanation": "Correct answer: A million to one"
+      "answer": "The Bog",
+      "category": "Entertainment: Japanese Anime & Manga",
+      "explanation": "Correct answer: The Bog"
     }
   ],
-  "quiz_updated_at": "2027-01-01T12:51:57.175641+00:00",
+  "quiz_updated_at": "2027-01-02T11:30:51.619075+00:00",
   "debrief": "",
   "concept": {
     "title": "",
